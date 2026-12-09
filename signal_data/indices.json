@@ -1,55 +1,55 @@
 {
-  "updated": "08 Dec 2026 08:49 IST",
+  "updated": "09 Dec 2026 05:57 IST",
   "indices": [
     {
       "name": "Nifty 50",
       "symbol": "^NSEI",
       "color": "#4fc3f7",
-      "price": 25921.2,
-      "prev": 25698.9,
-      "change": 222.3,
-      "change_pct": 0.87,
-      "time": "07 Dec 2026 15:41"
+      "price": 25935.35,
+      "prev": 25921.2,
+      "change": 14.15,
+      "change_pct": 0.05,
+      "time": "08 Dec 2026 15:42"
     },
     {
       "name": "Sensex",
       "symbol": "^BSESN",
       "color": "#81c784",
-      "price": 84199.85,
-      "prev": 83796.94,
-      "change": 402.91,
-      "change_pct": 0.48,
-      "time": "07 Dec 2026 15:42"
+      "price": 84539.02,
+      "prev": 84478.13,
+      "change": 60.89,
+      "change_pct": 0.07,
+      "time": "08 Dec 2026 15:42"
     },
     {
       "name": "Nifty Bank",
       "symbol": "^NSEBANK",
       "color": "#ffb74d",
-      "price": 64265.6,
-      "prev": 64118.75,
-      "change": 146.85,
-      "change_pct": 0.23,
-      "time": "07 Dec 2026 15:41"
+      "price": 64155.65,
+      "prev": 64265.6,
+      "change": -109.95,
+      "change_pct": -0.17,
+      "time": "08 Dec 2026 15:42"
     },
     {
       "name": "Nifty IT",
       "symbol": "^CNXIT",
       "color": "#ce93d8",
-      "price": 34443.95,
-      "prev": 32923.9,
-      "change": 1520.05,
-      "change_pct": 4.62,
-      "time": "07 Dec 2026 15:41"
+      "price": 34655.9,
+      "prev": 34444.0,
+      "change": 211.9,
+      "change_pct": 0.62,
+      "time": "08 Dec 2026 15:42"
     },
     {
       "name": "Nifty Midcap50",
       "symbol": "^NSMIDCP",
       "color": "#80cbc4",
-      "price": 73719.55,
-      "prev": 73433.6,
-      "change": 285.95,
-      "change_pct": 0.39,
-      "time": "07 Dec 2026 15:41"
+      "price": 73773.25,
+      "prev": 73719.55,
+      "change": 53.7,
+      "change_pct": 0.07,
+      "time": "08 Dec 2026 15:42"
     }
   ]
 }
