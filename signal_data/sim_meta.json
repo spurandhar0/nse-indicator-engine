@@ -1,16 +1,16 @@
 {
-  "last_run": "2026-12-09 00:27 IST",
-  "last_trade_day": "2026-12-08",
-  "total_signals": 15280,
-  "open_count": 349,
-  "closed_count": 1699,
+  "last_run": "2026-12-16 22:06 IST",
+  "last_trade_day": "2026-12-16",
+  "total_signals": 15396,
+  "open_count": 343,
+  "closed_count": 1725,
   "fe_count": 760,
-  "profit_count": 1658,
-  "loss_count": 41,
-  "win_rate": 97.6,
+  "profit_count": 1682,
+  "loss_count": 43,
+  "win_rate": 97.5,
   "avg_gain_pct": 10.0,
   "avg_loss_pct": -25.0,
-  "new_exits": 16,
-  "new_buys_added": 5,
-  "new_positions": 22
+  "new_exits": 26,
+  "new_buys_added": 32,
+  "new_positions": 20
 }
