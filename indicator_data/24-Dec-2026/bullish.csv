@@ -1,0 +1,685 @@
+Index,scId,StockName,type,currTrend,currPrice,performance,trendChngDate,trendChngPrice,updatedTime
+NIFTY 50,B03,BSE Limited,Stock,Very Bullish,"4,251.00",26.56,"26 Oct, 2026","3,359.00",Dec 24 | 15:59
+NIFTY 50,Z01,Eternal,Stock,Very Bullish,407.15,25.07,"26 Oct, 2026",325.55,Dec 24 | 15:59
+NIFTY 50,MHI,Max Healthcare,Stock,Very Bullish,"1,095.20",18.13,"04 Nov, 2026",927.15,Dec 24 | 15:59
+NIFTY 50,SPI,Sun Pharma,Stock,Very Bullish,"2,130.50",16.48,"05 Nov, 2026","1,829.00",Dec 24 | 15:55
+NIFTY 50,AHE,Apollo Hospital,Stock,Very Bullish,"9,457.50",15.34,"29 Oct, 2026","8,200.00",Dec 24 | 15:59
+NIFTY 50,EM,Eicher Motors,Stock,Very Bullish,"8,335.00",14.18,"28 Oct, 2026","7,300.00",Dec 24 | 15:59
+NIFTY 50,C,Cipla,Stock,Very Bullish,"1,536.60",12.52,"28 Oct, 2026","1,365.60",Dec 24 | 15:59
+NIFTY 50,LT,Larsen,Stock,Bullish,"4,220.00",11.01,"28 Oct, 2026","3,801.30",Dec 24 | 15:59
+NIFTY 50,GI01,Grasim,Stock,Bullish,"3,123.40",0.00,"24 Dec, 2026","3,123.40",Dec 24 | 15:59
+NIFTY 50,PGC,Power Grid Corp,Stock,Very Bullish,267.80,-0.24,"22 Dec, 2026",268.45,Dec 24 | 15:59
+NIFTY 50,TI01,Titan Company,Stock,Very Bullish,"4,776.00",-1.09,"08 Dec, 2026","4,828.70",Dec 24 | 15:58
+NIFTY BANK,BOB,Bank of Baroda,Stock,Very Bullish,294.50,22.04,"29 Oct, 2026",241.31,Dec 24 | 15:56
+NIFTY BANK,YB,Yes Bank,Stock,Bullish,19.69,5.97,"18 Dec, 2026",18.58,Dec 24 | 15:59
+NIFTY BANK,IIB,IndusInd Bank,Stock,Very Bullish,"1,015.20",3.80,"09 Dec, 2026",978.00,Dec 24 | 15:59
+NIFTY MIDCAP100,LL06,Laurus Labs,Stock,Very Bullish,"2,916.00",180.71,"01 Apr, 2026","1,038.80",Dec 24 | 15:58
+NIFTY MIDCAP100,GP08,Glenmark,Stock,Very Bullish,"3,292.80",43.17,"28 Oct, 2026","2,300.00",Dec 24 | 15:57
+NIFTY MIDCAP100,MOF01,Motilal Oswal,Stock,Very Bullish,"1,289.40",27.29,"04 Nov, 2026","1,013.00",Dec 24 | 15:52
+NIFTY MIDCAP100,BGV,Billionbrains G,Stock,Very Bullish,239.82,22.16,"02 Nov, 2026",196.31,Dec 24 | 15:59
+NIFTY MIDCAP100,KJI01,Kalyan Jeweller,Stock,Very Bullish,717.30,21.42,"06 Nov, 2026",590.75,Dec 24 | 15:58
+NIFTY MIDCAP100,PM02,Phoenix Mills,Stock,Very Bullish,"2,296.90",20.57,"27 Oct, 2026","1,905.00",Dec 24 | 15:52
+NIFTY MIDCAP100,MI25,Marico,Stock,Very Bullish,950.00,18.32,"29 Oct, 2026",802.90,Dec 24 | 15:55
+NIFTY MIDCAP100,AP,Aurobindo Pharm,Stock,Very Bullish,"1,928.50",14.70,"30 Oct, 2026","1,681.40",Dec 24 | 15:57
+NIFTY MIDCAP100,BL03,Biocon,Stock,Very Bullish,418.90,13.68,"09 Nov, 2026",368.50,Dec 24 | 15:54
+NIFTY MIDCAP100,FH,Fortis Health,Stock,Very Bullish,907.60,13.00,"16 Nov, 2026",803.20,Dec 24 | 15:57
+NIFTY MIDCAP100,MP21,Mankind Pharma,Stock,Very Bullish,"2,810.00",12.29,"27 Oct, 2026","2,502.50",Dec 24 | 15:58
+NIFTY MIDCAP100,FEV,FSN E-Com (Nyka,Stock,Very Bullish,375.75,10.71,"27 Oct, 2026",339.40,Dec 24 | 15:53
+NIFTY MIDCAP100,PF15,PB Fintech,Stock,Bullish,"1,226.60",9.15,"25 Nov, 2026","1,123.80",Dec 24 | 15:59
+NIFTY MIDCAP100,CF06,Coromandel Int,Stock,Very Bullish,"2,072.20",9.06,"05 Nov, 2026","1,900.00",Dec 24 | 15:58
+NIFTY MIDCAP100,BHE,BHEL,Stock,Very Bullish,451.60,6.77,"09 Nov, 2026",422.95,Dec 24 | 15:59
+NIFTY MIDCAP100,EI,Exide Ind,Stock,Very Bullish,409.75,4.42,"10 Dec, 2026",392.40,Dec 24 | 15:59
+NIFTY MIDCAP100,HPC,HINDPETRO,Stock,Very Bullish,393.20,1.34,"08 Dec, 2026",388.00,Dec 24 | 15:59
+NIFTY MIDCAP100,AL16,Alkem Lab,Stock,Very Bullish,"5,275.50",1.26,"16 Dec, 2026","5,210.00",Dec 24 | 15:51
+NIFTY MIDCAP100,MRF,MRF,Stock,Very Bullish,"130,485.00",0.30,"14 Dec, 2026","130,095.00",Dec 24 | 15:58
+NIFTY MIDCAP100,MI,Max Financial,Stock,Bullish,"1,420.00",0.00,"24 Dec, 2026","1,420.00",Dec 24 | 15:58
+NIFTY MIDCAP100,IPA02,ICICIAMC,Stock,Bullish,"2,960.00",-0.24,"22 Dec, 2026","2,967.00",Dec 24 | 15:57
+NIFTY NEXT 50,DL03,Divis Labs,Stock,Very Bullish,"12,929.00",36.02,"27 Oct, 2026","9,505.50",Dec 24 | 15:57
+NIFTY NEXT 50,MIC,Bosch,Stock,Very Bullish,"2,900.00",21.78,"28 Oct, 2026","2,381.25",Dec 24 | 15:59
+NIFTY NEXT 50,HAL,Hindustan Aeron,Stock,Very Bullish,"5,678.00",15.03,"25 Nov, 2026","4,936.00",Dec 24 | 15:59
+NIFTY NEXT 50,ABB,ABB India,Stock,Very Bullish,"7,570.00",11.75,"06 Nov, 2026","6,774.00",Dec 24 | 15:59
+NIFTY NEXT 50,CHC,Zydus Life,Stock,Very Bullish,"1,310.20",9.27,"02 Dec, 2026","1,199.00",Dec 24 | 15:59
+NIFTY NEXT 50,TP06,Torrent Pharma,Stock,Very Bullish,"5,115.00",7.37,"23 Nov, 2026","4,763.70",Dec 24 | 15:52
+NIFTY NEXT 50,IOC,IOC,Stock,Very Bullish,146.69,0.38,"23 Dec, 2026",146.14,Dec 24 | 15:59
+NIFTY 500,SBL04,Leela Palaces,Stock,Bullish,745.70,73.50,"12 Jun, 2026",429.80,Dec 24 | 15:54
+NIFTY 500,BT,FM,Stock,Very Bullish,"26,525.00",52.84,"30 Oct, 2026","17,355.00",Dec 24 | 15:50
+NIFTY 500,SLS02,Sai Life Sci,Stock,Very Bullish,"2,250.60",44.50,"30 Oct, 2026","1,557.50",Dec 24 | 15:59
+NIFTY 500,PTC02,PTC Industries,Stock,Bullish,"25,465.00",43.98,"13 Jul, 2026","17,687.00",Dec 24 | 15:59
+NIFTY 500,PRC,Navin Fluorine,Stock,Very Bullish,"12,005.00",41.22,"28 Oct, 2026","8,501.00",Dec 24 | 15:57
+NIFTY 500,AEL10,Ather Energy,Stock,Very Bullish,"2,160.60",37.18,"26 Oct, 2026","1,575.00",Dec 24 | 15:59
+NIFTY 500,AO05,Acutaas Chem,Stock,Very Bullish,"4,540.00",35.57,"26 Oct, 2026","3,348.80",Dec 24 | 15:56
+NIFTY 500,LTS,L&T Technology,Stock,Very Bullish,"4,543.80",32.50,"13 Oct, 2026","3,429.20",Dec 24 | 15:54
+NIFTY 500,SP42,Cohance Life,Stock,Very Bullish,601.15,29.53,"11 Nov, 2026",464.10,Dec 24 | 15:59
+NIFTY 500,UCL02,Urban Company,Stock,Very Bullish,200.67,27.92,"02 Nov, 2026",156.87,Dec 24 | 15:59
+NIFTY 500,IE07,Cyient,Stock,Very Bullish,"1,474.20",27.58,"20 Nov, 2026","1,155.50",Dec 24 | 15:58
+NIFTY 500,RF16,RamkrishnaForge,Stock,Very Bullish,878.45,26.20,"02 Nov, 2026",696.10,Dec 24 | 15:58
+NIFTY 500,BIL07,Belrise Ind,Stock,Very Bullish,294.64,25.33,"16 Nov, 2026",235.09,Dec 24 | 15:59
+NIFTY 500,ABL07,Anthem Bioscien,Stock,Very Bullish,"1,068.20",25.02,"03 Nov, 2026",854.45,Dec 24 | 15:57
+NIFTY 500,GUJAR54281,Gujarat Fluoro,Stock,Very Bullish,"5,549.20",24.31,"03 Nov, 2026","4,463.90",Dec 24 | 15:59
+NIFTY 500,DPI01,Data Patterns,Stock,Very Bullish,"5,225.60",23.51,"12 Nov, 2026","4,231.00",Dec 24 | 15:59
+NIFTY 500,ADH,Aster DM Qua,Stock,Very Bullish,875.05,21.61,"04 Nov, 2026",719.55,Dec 24 | 15:58
+NIFTY 500,AC02,Aegis Logistics,Stock,Very Bullish,"1,576.60",21.47,"27 Nov, 2026","1,297.90",Dec 24 | 15:58
+NIFTY 500,CA07,Craftsman,Stock,Very Bullish,"13,258.00",21.11,"12 Nov, 2026","10,947.00",Dec 24 | 15:59
+NIFTY 500,BLS,BLS Internation,Stock,Very Bullish,276.47,20.71,"03 Dec, 2026",229.04,Dec 24 | 15:59
+NIFTY 500,GH03,Global Health,Stock,Very Bullish,"1,563.70",20.43,"02 Nov, 2026","1,298.40",Dec 24 | 15:59
+NIFTY 500,AIL10,Aditya Infotech,Stock,Very Bullish,"4,393.80",20.39,"22 Sep, 2026","3,649.50",Dec 24 | 15:59
+NIFTY 500,MSW,Motherson SWI,Stock,Very Bullish,42.09,20.19,"26 Oct, 2026",35.02,Dec 24 | 15:59
+NIFTY 500,AVTL,Aegis Vopak,Stock,Very Bullish,318.90,19.80,"11 Nov, 2026",266.19,Dec 24 | 15:59
+NIFTY 500,HCL07,Honasa Consumer,Stock,Very Bullish,575.35,19.43,"05 Nov, 2026",481.75,Dec 24 | 15:57
+NIFTY 500,BEM,BEML,Stock,Very Bullish,"2,383.50",19.26,"27 Oct, 2026","1,998.60",Dec 24 | 15:58
+NIFTY 500,MC22,Minda Corp,Stock,Very Bullish,815.90,19.18,"03 Nov, 2026",684.60,Dec 24 | 15:57
+NIFTY 500,PM06,Poly Medicure,Stock,Very Bullish,"1,970.30",18.58,"15 Dec, 2026","1,661.60",Dec 24 | 15:56
+NIFTY 500,IL06,Indegene,Stock,Very Bullish,706.15,17.35,"26 Oct, 2026",601.75,Dec 24 | 15:57
+NIFTY 500,ML15,Meesho,Stock,Very Bullish,266.50,16.97,"28 Oct, 2026",227.84,Dec 24 | 15:59
+NIFTY 500,PP37,Piramal Pharma,Stock,Very Bullish,271.21,16.50,"28 Oct, 2026",232.80,Dec 24 | 15:58
+NIFTY 500,NL,Neuland Lab,Stock,Very Bullish,"23,675.00",16.50,"09 Nov, 2026","20,322.00",Dec 24 | 15:58
+NIFTY 500,VOC,Jubilant Pharmo,Stock,Very Bullish,"1,173.35",15.54,"07 Dec, 2026","1,015.55",Dec 24 | 15:59
+NIFTY 500,ML07,Poonawalla Fin,Stock,Very Bullish,532.20,15.27,"30 Oct, 2026",461.70,Dec 24 | 15:55
+NIFTY 500,EI14,Engineers India,Stock,Very Bullish,333.65,15.19,"02 Nov, 2026",289.65,Dec 24 | 15:59
+NIFTY 500,ARW,Anand Rathi,Stock,Very Bullish,"2,480.00",14.83,"16 Oct, 2026","2,159.70",Dec 24 | 15:51
+NIFTY 500,SBP04,Sona BLW,Stock,Very Bullish,973.95,14.33,"27 Oct, 2026",851.85,Dec 24 | 15:52
+NIFTY 500,M09,KPR Mill,Stock,Bullish,"1,231.80",13.77,"29 Oct, 2026","1,082.70",Dec 24 | 15:54
+NIFTY 500,SHA,Star Health,Stock,Very Bullish,639.75,13.28,"06 Nov, 2026",564.75,Dec 24 | 15:57
+NIFTY 500,PLN,Petronet LNG,Stock,Very Bullish,339.90,12.94,"02 Nov, 2026",300.95,Dec 24 | 15:52
+NIFTY 500,JCA,Jyoti CNC Auto,Stock,Very Bullish,"1,162.20",12.30,"04 Nov, 2026","1,034.95",Dec 24 | 15:54
+NIFTY 500,CH03,Chalet Hotels,Stock,Very Bullish,926.65,11.65,"16 Nov, 2026",829.95,Dec 24 | 15:52
+NIFTY 500,RB02,RBL Bank,Stock,Very Bullish,415.50,9.63,"09 Nov, 2026",379.00,Dec 24 | 15:55
+NIFTY 500,PL10,Physicswallah,Stock,Very Bullish,143.14,8.79,"13 Nov, 2026",131.58,Dec 24 | 15:57
+NIFTY 500,VDC01,Vijaya Diagnost,Stock,Very Bullish,"1,608.10",8.11,"16 Nov, 2026","1,487.50",Dec 24 | 15:52
+NIFTY 500,ET04,Endurance Techn,Stock,Very Bullish,"2,856.70",7.63,"09 Dec, 2026","2,654.10",Dec 24 | 15:55
+NIFTY 500,NP01,Natco Pharma,Stock,Very Bullish,863.25,5.64,"08 Dec, 2026",817.15,Dec 24 | 15:59
+NIFTY 500,SST07,Syrma SGS,Stock,Very Bullish,"1,683.00",4.48,"30 Nov, 2026","1,610.90",Dec 24 | 15:53
+NIFTY 500,SM09,Swan Corp,Stock,Bullish,267.31,4.37,"07 Dec, 2026",256.11,Dec 24 | 15:57
+NIFTY 500,TT12,Triveni Turbine,Stock,Bullish,495.25,2.93,"17 Dec, 2026",481.15,Dec 24 | 15:57
+NIFTY 500,CGC01,CG Consumer,Stock,Bullish,216.00,2.86,"17 Dec, 2026",210.00,Dec 24 | 15:55
+NIFTY 500,AT,Apollo Tyres,Stock,Very Bullish,440.50,2.48,"09 Dec, 2026",429.85,Dec 24 | 15:59
+NIFTY 500,FS07,Firstsource Sol,Stock,Bullish,292.90,1.83,"03 Dec, 2026",287.65,Dec 24 | 15:56
+NIFTY 500,FCT,Fert and Chem,Stock,Bullish,803.45,1.73,"08 Dec, 2026",789.80,Dec 24 | 15:57
+NIFTY 500,TT04,Timken,Stock,Very Bullish,"3,150.70",1.39,"21 Dec, 2026","3,107.60",Dec 24 | 15:56
+NIFTY 500,HSA01,Bayer CropScien,Stock,Bullish,"3,440.30",1.05,"16 Dec, 2026","3,404.70",Dec 24 | 15:54
+NIFTY 500,SI62,Syngene Intl,Stock,Very Bullish,447.60,0.90,"18 Dec, 2026",443.60,Dec 24 | 15:59
+NIFTY 500,GI22,Granules India,Stock,Bullish,844.60,0.82,"23 Nov, 2026",837.75,Dec 24 | 15:59
+NIFTY 500,ABD,Allied Blenders,Stock,Very Bullish,848.10,0.81,"23 Dec, 2026",841.30,Dec 24 | 15:57
+NIFTY 500,BSL06,Brainbees Solu,Stock,Bullish,171.86,0.42,"23 Dec, 2026",171.14,Dec 24 | 15:59
+NIFTY 500,AF32,AAVAS Financier,Stock,Bullish,"1,114.80",0.35,"23 Dec, 2026","1,110.90",Dec 24 | 15:58
+NIFTY 500,GMD,GMDC,Stock,Bullish,461.85,0.00,"24 Dec, 2026",461.85,Dec 24 | 15:59
+NIFTY 500,AI,Aarti Ind,Stock,Bullish,457.00,0.00,"24 Dec, 2026",457.00,Dec 24 | 15:58
+NIFTY 500,JI12,Jubilant Ing.,Stock,Very Bullish,662.40,0.00,"24 Dec, 2026",662.40,Dec 24 | 15:59
+NIFTY 500,JRRL,Jain Resource,Stock,Bullish,291.00,0.00,"24 Dec, 2026",291.00,Dec 24 | 15:57
+NIFTY 500,MG02,Mahanagar Gas,Stock,Very Bullish,"1,117.60",-0.01,"14 Dec, 2026","1,117.70",Dec 24 | 15:57
+NIFTY 500,EL01,Eris Life,Stock,Very Bullish,"1,313.20",-0.36,"18 Dec, 2026","1,317.90",Dec 24 | 15:53
+NIFTY 500,THC,Cemindia Proj,Stock,Very Bullish,"1,385.80",-0.50,"18 Dec, 2026","1,392.80",Dec 24 | 15:59
+NIFTY 500,KEC03,KEC Intl,Stock,Bullish,309.85,-1.42,"23 Dec, 2026",314.30,Dec 24 | 15:58
+NIFTY 500,ES07,eClerx Services,Stock,Very Bullish,"1,630.50",-1.74,"23 Dec, 2026","1,659.30",Dec 24 | 15:57
+NIFTY 500,PP36,Paradeep Phosph,Stock,Bullish,144.92,-2.38,"14 Dec, 2026",148.45,Dec 24 | 15:59
+NIFTY 500,S14,SJVN,Stock,Very Bullish,62.20,-2.54,"22 Dec, 2026",63.82,Dec 24 | 15:59
+ALL NSE,DSK,DS Kulkarni,Stock,Very Bullish,74.53,361.77,"21 Aug, 2026",16.14,Dec 24 | 15:50
+ALL NSE,SS44,Quintegra Solut,Stock,Very Bullish,6.43,359.29,"05 Oct, 2026",1.40,Dec 24 | 15:15
+ALL NSE,KJL,Kabra Jewels,Stock,Very Bullish,430.45,290.61,"09 Oct, 2026",110.20,Dec 24 | 15:41
+ALL NSE,A10,Arcotech,Stock,Very Bullish,7.13,265.64,"09 Aug, 2021",1.95,Dec 24 | 15:50
+ALL NSE,NR03,Nupur,Stock,Very Bullish,206.21,255.04,"26 May, 2026",58.08,Dec 24 | 15:56
+ALL NSE,SGF04,Shreeji Global ,Stock,Very Bullish,150.00,221.41,"28 Oct, 2026",46.67,Dec 24 | 15:41
+ALL NSE,UFS02,Usha Financial ,Stock,Very Bullish,40.80,213.85,"08 Oct, 2026",13.00,Dec 24 | 15:53
+ALL NSE,BP11,Bafna Pharma,Stock,Bullish,634.40,161.66,"21 Aug, 2026",242.45,Dec 24 | 15:15
+ALL NSE,HTI,HP Telecom Ind,Stock,Very Bullish,713.95,159.62,"22 Jun, 2026",275.00,Dec 24 | 15:59
+ALL NSE,PD09,Panache Digilif,Stock,Very Bullish,899.00,153.10,"01 Jun, 2026",355.20,Dec 24 | 15:52
+ALL NSE,OLL02,Oneclick Logi.,Stock,Bullish,407.90,121.14,"28 Aug, 2026",184.45,Dec 24 | 15:52
+ALL NSE,FTL04,Fascinate Texti,Stock,Bullish,144.50,115.35,"29 Sep, 2026",67.10,Dec 24 | 15:58
+ALL NSE,APL05,Arabian Petrole,Stock,Very Bullish,145.00,101.39,"04 Aug, 2026",72.00,Dec 24 | 15:59
+ALL NSE,U02,Utssav CZ Gold ,Stock,Very Bullish,338.40,99.41,"08 Dec, 2026",169.70,Dec 24 | 15:50
+ALL NSE,OCA,Onelife Capital,Stock,Bullish,65.89,98.76,"15 Sep, 2026",33.15,Dec 24 | 15:54
+ALL NSE,CC22,Adroit Infotech,Stock,Bullish,17.83,92.76,"24 Jul, 2026",9.25,Dec 24 | 15:50
+ALL NSE,NSL04,NINtec SYSTEMS ,Stock,Very Bullish,"1,413.20",91.71,"29 Sep, 2026",737.15,Dec 24 | 15:53
+ALL NSE,SE29,SBC Exports,Stock,Very Bullish,79.34,91.41,"27 Aug, 2026",41.45,Dec 24 | 15:58
+ALL NSE,AO04,Ambani Orgochem,Stock,Very Bullish,216.00,87.83,"25 Sep, 2026",115.00,Dec 24 | 15:41
+ALL NSE,JSR02,JHS Svendgaard,Stock,Very Bullish,37.21,85.49,"25 Sep, 2026",20.06,Dec 24 | 15:15
+ALL NSE,UPG,United Polyfab ,Stock,Very Bullish,57.59,82.19,"12 Aug, 2026",31.61,Dec 24 | 15:54
+ALL NSE,G,Greaves Cotton,Stock,Very Bullish,371.15,79.95,"02 Nov, 2026",206.25,Dec 24 | 15:59
+ALL NSE,AIAL,Aspire & Innova,Stock,Very Bullish,25.50,78.95,"28 Sep, 2026",14.25,Dec 24 | 15:41
+ALL NSE,ESI,Eastern Silk,Stock,Very Bullish,119.13,75.19,"09 Nov, 2026",68.00,Dec 24 | 15:41
+ALL NSE,CS18,Chemplast,Stock,Very Bullish,347.55,74.09,"03 Nov, 2026",199.64,Dec 24 | 15:58
+ALL NSE,SLL01,Sunrest,Stock,Very Bullish,71.50,72.50,"18 Nov, 2026",41.45,Dec 24 | 15:41
+ALL NSE,GCS03,Gretex Corporat,Stock,Very Bullish,878.80,71.59,"24 Aug, 2026",512.15,Dec 24 | 15:59
+ALL NSE,SSTL,Sambhv Steel,Stock,Very Bullish,183.31,67.91,"15 Jun, 2026",109.17,Dec 24 | 15:58
+ALL NSE,BSR02,Baazar Style Re,Stock,Very Bullish,642.30,64.38,"06 Nov, 2026",390.75,Dec 24 | 15:59
+ALL NSE,RFP01,RFBL Flexi,Stock,Bullish,157.45,58.08,"12 Nov, 2026",99.60,Dec 24 | 15:50
+ALL NSE,N06,Nelcast,Stock,Very Bullish,205.86,55.25,"28 Oct, 2026",132.60,Dec 24 | 15:56
+ALL NSE,MTI05,Manomay Tex Ind,Stock,Very Bullish,292.50,53.60,"17 Jul, 2026",190.43,Dec 24 | 15:52
+ALL NSE,ICI07,Indo Count,Stock,Very Bullish,681.85,51.76,"29 Oct, 2026",449.30,Dec 24 | 15:57
+ALL NSE,GF05,Tikona Commu,Stock,Very Bullish,53.06,51.69,"02 Dec, 2026",34.98,Dec 24 | 15:15
+ALL NSE,GS04,U. Y. Fincorp,Stock,Very Bullish,29.74,50.28,"28 Sep, 2026",19.79,Dec 24 | 15:53
+ALL NSE,LGHL18475,Laxmi Goldorna,Stock,Very Bullish,299.90,49.92,"30 Sep, 2026",200.04,Dec 24 | 15:41
+ALL NSE,M04,Milkfood,Stock,Very Bullish,124.91,49.32,"28 Sep, 2026",83.65,Dec 24 | 15:55
+ALL NSE,ASL13,Arisinfra Solut,Stock,Very Bullish,208.93,48.27,"27 Oct, 2026",140.91,Dec 24 | 15:58
+ALL NSE,HALDE53985,Halder Venture,Stock,Very Bullish,378.00,47.96,"28 Oct, 2026",255.48,Dec 24 | 15:41
+ALL NSE,SGL01,Standard Eng,Stock,Very Bullish,559.55,46.57,"01 Dec, 2026",381.75,Dec 24 | 15:59
+ALL NSE,AP29,Alembic Pharma,Stock,Very Bullish,"1,176.00",46.49,"03 Nov, 2026",802.80,Dec 24 | 15:58
+ALL NSE,IT04,Intrasoft Tech,Stock,Very Bullish,132.14,46.40,"17 Sep, 2026",90.26,Dec 24 | 15:52
+ALL NSE,QHT,Quick Heal Tech,Stock,Very Bullish,245.67,45.10,"04 Dec, 2026",169.31,Dec 24 | 15:59
+ALL NSE,MS24,Manaksia Steels,Stock,Bullish,161.91,44.90,"29 Oct, 2026",111.74,Dec 24 | 15:59
+ALL NSE,SCS05,Systematix Corp,Stock,Very Bullish,91.52,44.72,"07 Sep, 2026",63.24,Dec 24 | 15:53
+ALL NSE,SF18,Syncom Formula,Stock,Very Bullish,30.32,43.09,"16 Nov, 2026",21.19,Dec 24 | 15:59
+ALL NSE,AH11,Aatmaj Health,Stock,Very Bullish,27.50,42.86,"16 Sep, 2026",19.25,Dec 24 | 15:50
+ALL NSE,WL02,Womancart,Stock,Very Bullish,124.00,42.86,"27 Nov, 2026",86.80,Dec 24 | 15:50
+ALL NSE,PC02,Alicon Castallo,Stock,Very Bullish,"1,036.40",42.10,"18 Sep, 2026",729.35,Dec 24 | 15:53
+ALL NSE,MKCL,Madhur Knit Cra,Stock,Bullish,80.30,40.88,"15 Oct, 2026",57.00,Dec 24 | 15:51
+ALL NSE,RTL05,Rama Telecom,Stock,Very Bullish,116.80,38.22,"09 Oct, 2026",84.50,Dec 24 | 15:41
+ALL NSE,IIL06,iValue Infosolu,Stock,Very Bullish,306.11,36.93,"16 Nov, 2026",223.55,Dec 24 | 15:59
+ALL NSE,FOI,Fine Organics,Stock,Very Bullish,"7,271.50",36.84,"09 Nov, 2026","5,314.00",Dec 24 | 15:59
+ALL NSE,BPLL,Brace Port Logi,Stock,Bullish,94.05,36.60,"04 Nov, 2026",68.85,Dec 24 | 15:41
+ALL NSE,HPF01,Pearl Global In,Stock,Very Bullish,"1,729.70",36.51,"03 Nov, 2026","1,267.10",Dec 24 | 15:59
+ALL NSE,TCL04,TechD Cybersecu,Stock,Very Bullish,712.00,36.46,"04 Dec, 2026",521.75,Dec 24 | 15:41
+ALL NSE,BHL02,Bajaj Health,Stock,Very Bullish,470.35,36.45,"25 Nov, 2026",344.70,Dec 24 | 15:52
+ALL NSE,IIL04,Inox India,Stock,Very Bullish,"2,686.80",36.43,"17 Nov, 2026","1,969.40",Dec 24 | 15:59
+ALL NSE,LME01,Le Merite,Stock,Very Bullish,28.32,36.22,"30 Oct, 2026",20.79,Dec 24 | 15:57
+ALL NSE,DRI02,Divyadhan Recyc,Stock,Very Bullish,51.55,36.02,"15 Dec, 2026",37.90,Dec 24 | 15:50
+ALL NSE,CCSL,Coreintegra Con,Stock,Bullish,154.00,35.98,"09 Nov, 2026",113.25,Dec 24 | 15:15
+ALL NSE,SCP02,Sheetal Cool Pr,Stock,Very Bullish,812.90,35.69,"06 Nov, 2026",599.10,Dec 24 | 15:54
+ALL NSE,ZMBL,Zetwerk Manufac,Stock,Bullish,245.06,34.71,"23 Nov, 2026",181.92,Dec 24 | 15:59
+ALL NSE,RRL04,Rubicon Researc,Stock,Very Bullish,"2,098.70",34.59,"29 Oct, 2026","1,559.30",Dec 24 | 15:55
+ALL NSE,SKFL,Shree Karni Fab,Stock,Very Bullish,558.15,34.33,"30 Oct, 2026",415.50,Dec 24 | 15:59
+ALL NSE,BGT,Bikewo Green,Stock,Bullish,166.15,34.10,"02 Nov, 2026",123.90,Dec 24 | 15:59
+ALL NSE,AEL09,Ajax Eng,Stock,Very Bullish,753.20,33.55,"12 Nov, 2026",564.00,Dec 24 | 15:55
+ALL NSE,SPL13,Sudeep Pharma,Stock,Very Bullish,"1,490.60",33.21,"28 Oct, 2026","1,119.00",Dec 24 | 15:51
+ALL NSE,MIL21,Monolithisch,Stock,Very Bullish,"1,687.75",33.17,"27 Oct, 2026","1,267.35",Dec 24 | 15:51
+ALL NSE,IL10,Indo-MIM,Stock,Very Bullish,"1,559.90",33.14,"30 Oct, 2026","1,171.60",Dec 24 | 15:58
+ALL NSE,BPLPH54109,Bharat Parenter,Stock,Very Bullish,"2,524.50",32.19,"12 Nov, 2026","1,909.80",Dec 24 | 15:53
+ALL NSE,SCL08,Sai Capital Ltd,Stock,Bullish,217.00,32.00,"22 Dec, 2026",164.40,Dec 24 | 15:58
+ALL NSE,AI74,Aether Ind.,Stock,Very Bullish,"2,084.80",31.11,"09 Nov, 2026","1,590.10",Dec 24 | 15:54
+ALL NSE,NLAGIL,Neelam Linens,Stock,Bullish,9.70,31.08,"16 Dec, 2026",7.40,Dec 24 | 15:41
+ALL NSE,AP32,AARTIPHARM,Stock,Very Bullish,"1,215.60",31.04,"29 Oct, 2026",927.65,Dec 24 | 15:59
+ALL NSE,W3IL,WOL 3D India,Stock,Very Bullish,205.25,30.98,"07 Dec, 2026",156.70,Dec 24 | 15:41
+ALL NSE,E11,eMudhra,Stock,Very Bullish,579.40,30.89,"04 Dec, 2026",442.65,Dec 24 | 15:59
+ALL NSE,GE05,Gokaldas Export,Stock,Very Bullish,934.45,30.88,"16 Nov, 2026",713.95,Dec 24 | 15:58
+ALL NSE,IT07,Ideaforge Tech,Stock,Very Bullish,904.50,30.54,"20 Nov, 2026",692.90,Dec 24 | 15:59
+ALL NSE,KP14,Krishana Phosch,Stock,Very Bullish,247.22,30.42,"22 Sep, 2026",189.55,Dec 24 | 15:50
+ALL NSE,TE03,EBIX,Stock,Bullish,20.31,29.86,"08 Dec, 2026",15.64,Dec 24 | 15:55
+ALL NSE,SGR,Shree Ganesh Re,Stock,Very Bullish,853.75,29.31,"27 Nov, 2026",660.25,Dec 24 | 15:54
+ALL NSE,SII01,Safari Ind,Stock,Very Bullish,"1,688.90",29.25,"11 Nov, 2026","1,306.70",Dec 24 | 15:52
+ALL NSE,DA03,Dollex Agrotech,Stock,Very Bullish,47.44,28.91,"27 Oct, 2026",36.80,Dec 24 | 15:41
+ALL NSE,GMM01,GMM Pfaudler,Stock,Very Bullish,"1,608.50",28.77,"26 Nov, 2026","1,249.10",Dec 24 | 15:59
+ALL NSE,MP16,Madhucon Proj,Stock,Very Bullish,5.43,28.37,"04 Dec, 2026",4.23,Dec 24 | 15:50
+ALL NSE,SMI04,Sharda Motor,Stock,Bullish,"1,123.10",27.39,"08 Nov, 2026",881.60,Dec 24 | 15:58
+ALL NSE,CIL08,Carraro India L,Stock,Very Bullish,639.80,27.25,"01 Dec, 2026",502.80,Dec 24 | 15:59
+ALL NSE,OPO,One Point One S,Stock,Very Bullish,94.90,27.21,"27 Nov, 2026",74.60,Dec 24 | 15:57
+ALL NSE,LAT,Lumax Auto Tech,Stock,Very Bullish,"2,594.80",27.00,"28 Oct, 2026","2,043.10",Dec 24 | 15:55
+ALL NSE,ADP03,Akums Drugs & P,Stock,Very Bullish,960.80,26.96,"27 Nov, 2026",756.75,Dec 24 | 15:58
+ALL NSE,GP15,Goldstar Power,Stock,Very Bullish,13.20,26.92,"03 Dec, 2026",10.40,Dec 24 | 15:58
+ALL NSE,HGG,Haldyn Glass,Stock,Very Bullish,171.27,26.42,"19 Nov, 2026",135.48,Dec 24 | 15:59
+ALL NSE,HMV,Hindustan Media,Stock,Very Bullish,102.57,26.36,"05 Nov, 2026",81.17,Dec 24 | 15:57
+ALL NSE,ZIMLA54140,ZIM Lab,Stock,Very Bullish,172.79,26.25,"09 Nov, 2026",136.86,Dec 24 | 15:56
+ALL NSE,TPI01,Tokyo Plast,Stock,Bullish,101.00,26.17,"01 Dec, 2026",80.05,Dec 24 | 15:41
+ALL NSE,EEI,Eimco Elecon,Stock,Very Bullish,"2,905.70",25.96,"04 Nov, 2026","2,306.90",Dec 24 | 15:50
+ALL NSE,SE30,Sansera,Stock,Very Bullish,"5,393.20",25.70,"27 Oct, 2026","4,290.60",Dec 24 | 15:56
+ALL NSE,LP06,Lincoln Pharma,Stock,Bullish,657.60,25.68,"14 Dec, 2026",523.25,Dec 24 | 15:56
+ALL NSE,HCL04,Hindcon Chemica,Stock,Very Bullish,32.52,25.61,"11 Nov, 2026",25.89,Dec 24 | 15:53
+ALL NSE,CMC01,Centum Electron,Stock,Very Bullish,"5,343.40",25.36,"03 Dec, 2026","4,262.60",Dec 24 | 15:58
+ALL NSE,TML01,Taurian Mps,Stock,Very Bullish,752.45,25.01,"03 Nov, 2026",601.90,Dec 24 | 15:41
+ALL NSE,GE07,Global Educatio,Stock,Very Bullish,183.22,25.01,"07 Dec, 2026",146.56,Dec 24 | 15:56
+ALL NSE,JT03,Jalan Transolut,Stock,Very Bullish,2.00,25.00,"04 Dec, 2026",1.60,Dec 24 | 15:41
+ALL NSE,A09,S P Apparels,Stock,Very Bullish,230.15,24.97,"11 Nov, 2026",184.17,Dec 24 | 15:59
+ALL NSE,B04,Beardsell,Stock,Very Bullish,30.41,24.94,"04 Nov, 2026",24.34,Dec 24 | 15:59
+ALL NSE,KDA,Krishna Defence,Stock,Very Bullish,"1,496.50",24.60,"05 Oct, 2026","1,201.00",Dec 24 | 15:59
+ALL NSE,PEC02,PRITIKA,Stock,Bullish,83.95,24.46,"07 Oct, 2026",67.45,Dec 24 | 15:41
+ALL NSE,RP17,Roto Pumps,Stock,Very Bullish,78.59,24.37,"05 Nov, 2026",63.19,Dec 24 | 15:53
+ALL NSE,CGSIL,Creative Graphi,Stock,Bullish,187.35,24.07,"04 Nov, 2026",151.00,Dec 24 | 15:51
+ALL NSE,PVL01,Prizor Viztech,Stock,Very Bullish,"1,539.55",23.61,"26 Oct, 2026","1,245.50",Dec 24 | 15:41
+ALL NSE,R03,Rollatainers,Stock,Very Bullish,5.87,23.58,"08 Nov, 2026",4.75,Dec 24 | 15:59
+ALL NSE,TP,TPL Plastech,Stock,Very Bullish,83.76,23.54,"06 Nov, 2026",67.80,Dec 24 | 15:58
+ALL NSE,KM05,Kovai Medical,Stock,Very Bullish,"7,393.00",23.32,"04 Nov, 2026","5,995.00",Dec 24 | 15:51
+ALL NSE,APL07,Accretion Pharm,Stock,Very Bullish,246.05,23.30,"02 Nov, 2026",199.55,Dec 24 | 15:41
+ALL NSE,SMTL,Sahajanand Medi,Stock,Bullish,653.70,23.17,"18 Dec, 2026",530.75,Dec 24 | 15:53
+ALL NSE,AI64,Arfin India,Stock,Very Bullish,116.65,22.88,"25 Nov, 2026",94.93,Dec 24 | 15:54
+ALL NSE,IE06,Sunteck Realty,Stock,Very Bullish,348.80,22.58,"02 Nov, 2026",284.55,Dec 24 | 15:54
+ALL NSE,M10,Manaksia,Stock,Very Bullish,78.06,22.39,"15 Dec, 2026",63.78,Dec 24 | 15:54
+ALL NSE,SLR,Shankar Lal Ram,Stock,Very Bullish,55.58,21.99,"10 Dec, 2026",45.56,Dec 24 | 15:53
+ALL NSE,PMF01,Parag Milk Food,Stock,Bullish,354.80,21.52,"04 Nov, 2026",291.98,Dec 24 | 15:59
+ALL NSE,MHEL,Manipal Health ,Stock,Very Bullish,798.80,21.32,"08 Nov, 2026",658.40,Dec 24 | 15:55
+ALL NSE,KTL,Kody Technolab,Stock,Bullish,"1,854.65",21.29,"09 Nov, 2026","1,529.15",Dec 24 | 15:41
+ALL NSE,REL04,Runwal Ent.,Stock,Very Bullish,285.00,21.19,"13 Nov, 2026",235.17,Dec 24 | 15:57
+ALL NSE,JLLHL,Jupiter Life,Stock,Bullish,311.05,21.15,"28 Oct, 2026",256.75,Dec 24 | 15:53
+ALL NSE,PDS01,Paras Defence,Stock,Very Bullish,"1,577.00",21.07,"27 Nov, 2026","1,302.60",Dec 24 | 15:59
+ALL NSE,KEL06,Ken Enterprises,Stock,Very Bullish,50.60,21.05,"17 Sep, 2026",41.80,Dec 24 | 15:50
+ALL NSE,ACI14,Archean Chem,Stock,Very Bullish,559.85,20.93,"03 Dec, 2026",462.95,Dec 24 | 15:53
+ALL NSE,AD,Aarti Drugs,Stock,Very Bullish,539.50,20.45,"28 Oct, 2026",447.90,Dec 24 | 15:59
+ALL NSE,STL09,Sanathan Textil,Stock,Very Bullish,623.90,20.43,"02 Nov, 2026",518.05,Dec 24 | 15:57
+ALL NSE,GIC11,Globe Internati,Stock,Very Bullish,33.96,20.38,"26 Nov, 2026",28.21,Dec 24 | 15:51
+ALL NSE,API02,Ansal Propertie,Stock,Very Bullish,4.09,20.29,"10 Dec, 2026",3.40,Dec 24 | 15:50
+ALL NSE,MC25,Mahickra Chemic,Stock,Very Bullish,348.70,20.24,"29 Oct, 2026",290.00,Dec 24 | 15:41
+ALL NSE,NAT,Net Avenue Tech,Stock,Very Bullish,6.30,20.00,"23 Nov, 2026",5.25,Dec 24 | 15:41
+ALL NSE,IDL02,Invicta Diagnos,Stock,Very Bullish,86.60,19.86,"10 Dec, 2026",72.25,Dec 24 | 15:41
+ALL NSE,EPIL,EMA Partners In,Stock,Very Bullish,99.80,19.74,"28 Oct, 2026",83.35,Dec 24 | 15:41
+ALL NSE,TIIL,Tonbo Imaging,Stock,Bullish,"1,780.90",19.72,"01 Dec, 2026","1,487.60",Dec 24 | 15:56
+ALL NSE,SGE02,HLE Glascoat,Stock,Very Bullish,516.00,19.50,"14 Dec, 2026",431.80,Dec 24 | 15:59
+ALL NSE,BEL,BLS E-Services,Stock,Very Bullish,182.18,19.39,"08 Dec, 2026",152.59,Dec 24 | 15:53
+ALL NSE,NGO,Nakoda Group,Stock,Very Bullish,47.36,19.35,"28 Oct, 2026",39.68,Dec 24 | 15:50
+ALL NSE,HKA,Privi Special,Stock,Very Bullish,"4,116.50",19.28,"08 Nov, 2026","3,451.20",Dec 24 | 15:51
+ALL NSE,AHE02,Axis NiftyHeal,ETF,Very Bullish,194.96,19.15,"28 Oct, 2026",163.63,Dec 24 | 15:52
+ALL NSE,KSS02,KRISHCA,Stock,Very Bullish,229.70,19.11,"03 Nov, 2026",192.85,Dec 24 | 15:50
+ALL NSE,SSL21,Shreedhar Spinn,Stock,Very Bullish,199.50,18.96,"19 Nov, 2026",167.70,Dec 24 | 15:41
+ALL NSE,V3CL,Value 360 Comm,Stock,Very Bullish,100.75,18.95,"09 Nov, 2026",84.70,Dec 24 | 15:54
+ALL NSE,JMA01,Jullundur Motor,Stock,Bullish,107.23,18.91,"08 Nov, 2026",90.18,Dec 24 | 15:41
+ALL NSE,NIN,Nipp NiftyPhar,ETF,Very Bullish,32.42,18.89,"28 Oct, 2026",27.27,Dec 24 | 15:59
+ALL NSE,SME03,CRESTO TECHNO,Stock,Very Bullish,21.82,18.85,"25 Nov, 2026",18.36,Dec 24 | 15:57
+ALL NSE,DAH,Dr Agarwals,Stock,Very Bullish,580.10,18.70,"29 Oct, 2026",488.70,Dec 24 | 15:54
+ALL NSE,IPH,Ipru Nifty Hea,ETF,Very Bullish,196.56,18.57,"28 Oct, 2026",165.78,Dec 24 | 15:59
+ALL NSE,SI72,Sikko Industrie,Stock,Very Bullish,6.13,18.34,"30 Nov, 2026",5.18,Dec 24 | 15:50
+ALL NSE,AIL12,ArMee Infotech,Stock,Bullish,353.95,18.32,"03 Dec, 2026",299.15,Dec 24 | 15:55
+ALL NSE,DTL03,Dhoot Transmiss,Stock,Bullish,"1,913.90",18.31,"27 Nov, 2026","1,617.70",Dec 24 | 15:59
+ALL NSE,BVX,Digjam,Stock,Very Bullish,64.20,18.17,"14 Dec, 2026",54.33,Dec 24 | 15:41
+ALL NSE,SCT01,Sasken Tech,Stock,Very Bullish,"2,169.50",18.15,"17 Nov, 2026","1,836.20",Dec 24 | 15:52
+ALL NSE,ABS02,ABSL NiftyHeal,ETF,Very Bullish,19.68,18.13,"29 Oct, 2026",16.66,Dec 24 | 15:50
+ALL NSE,LNP,ACS TECHNOLOGIE,Stock,Very Bullish,82.94,18.00,"11 Dec, 2026",70.29,Dec 24 | 15:58
+ALL NSE,DEL05,Diffusion Engin,Stock,Very Bullish,494.15,17.77,"06 Nov, 2026",419.60,Dec 24 | 15:54
+ALL NSE,AT23,Avalon Technolo,Stock,Very Bullish,"2,375.50",17.72,"03 Dec, 2026","2,017.90",Dec 24 | 15:59
+ALL NSE,TT03,BLACK BOX,Stock,Bullish,"1,021.90",17.70,"11 Nov, 2026",868.20,Dec 24 | 15:59
+ALL NSE,AKS01,Sunrakshakk Ind,Stock,Very Bullish,420.00,17.50,"09 Dec, 2026",357.45,Dec 24 | 15:50
+ALL NSE,MAN10,HEALTHCARE,ETF,Very Bullish,24.82,17.35,"29 Oct, 2026",21.15,Dec 24 | 15:50
+ALL NSE,OCP,Orchid Pharma,Stock,Bullish,"1,082.60",17.13,"16 Nov, 2026",924.25,Dec 24 | 15:57
+ALL NSE,VSS01,Vardhman Steels,Stock,Very Bullish,424.75,17.12,"08 Nov, 2026",362.65,Dec 24 | 15:55
+ALL NSE,QPEEL,Quality Power,Stock,Very Bullish,"1,694.60",16.88,"08 Nov, 2026","1,449.90",Dec 24 | 15:59
+ALL NSE,MCL05,Master Compo.,Stock,Very Bullish,543.70,16.79,"04 Dec, 2026",465.55,Dec 24 | 15:41
+ALL NSE,MOCAP30065,MOCAPITAL,ETF,Bullish,61.09,16.76,"02 Nov, 2026",52.32,Dec 24 | 15:59
+ALL NSE,KGK,KIRLPNU,Stock,Very Bullish,743.80,16.72,"27 Nov, 2026",637.25,Dec 24 | 15:57
+ALL NSE,MOHEA10508,MO BSE Health,ETF,Very Bullish,58.92,16.70,"29 Oct, 2026",50.49,Dec 24 | 15:53
+ALL NSE,CG03,Cellecor,Stock,Very Bullish,33.60,16.67,"08 Dec, 2026",28.80,Dec 24 | 15:58
+ALL NSE,AM13,Avro India,Stock,Bullish,6.32,16.61,"22 Dec, 2026",5.42,Dec 24 | 15:57
+ALL NSE,SI03,Sangam India,Stock,Bullish,719.00,16.58,"08 Nov, 2026",616.75,Dec 24 | 15:55
+ALL NSE,GBH,Gr Hospitals,ETF,Very Bullish,54.70,16.46,"02 Nov, 2026",46.97,Dec 24 | 15:59
+ALL NSE,SPL16,Symbiotec Pharm,Stock,Bullish,"1,817.90",16.35,"09 Dec, 2026","1,562.40",Dec 24 | 15:59
+ALL NSE,GPEL,Gala Precision ,Stock,Very Bullish,"1,409.70",16.05,"09 Dec, 2026","1,214.70",Dec 24 | 15:56
+ALL NSE,SMS,HALEOSLABS,Stock,Bullish,"1,848.50",15.96,"12 Nov, 2026","1,594.10",Dec 24 | 15:56
+ALL NSE,NS11,Meghna Infracon,Stock,Bullish,783.75,15.50,"30 Nov, 2026",678.55,Dec 24 | 15:41
+ALL NSE,SIL24,Slone Infosyste,Stock,Very Bullish,153.35,15.26,"16 Dec, 2026",133.05,Dec 24 | 15:41
+ALL NSE,KIL06,Khadim India,Stock,Very Bullish,139.12,15.22,"08 Dec, 2026",120.74,Dec 24 | 15:53
+ALL NSE,SML08,SEDEMAC Mechatr,Stock,Very Bullish,"3,665.90",15.01,"25 Nov, 2026","3,187.50",Dec 24 | 15:59
+ALL NSE,TT08,Time Techno,Stock,Very Bullish,204.28,14.89,"08 Nov, 2026",177.81,Dec 24 | 15:57
+ALL NSE,TAR,Balaxi Pharma,Stock,Very Bullish,30.39,14.81,"17 Nov, 2026",26.47,Dec 24 | 15:58
+ALL NSE,ME10,Minal Ind,Stock,Very Bullish,3.57,14.79,"15 Dec, 2026",3.11,Dec 24 | 15:53
+ALL NSE,MH09,Metropolis,Stock,Very Bullish,631.80,14.62,"28 Oct, 2026",551.20,Dec 24 | 15:59
+ALL NSE,SEP01,Shaily Engg,Stock,Very Bullish,"3,868.30",14.46,"26 Nov, 2026","3,379.60",Dec 24 | 15:58
+ALL NSE,TFS03,Teamtech Form,Stock,Very Bullish,188.85,14.45,"03 Dec, 2026",165.00,Dec 24 | 15:41
+ALL NSE,XI,Xpro India,Stock,Very Bullish,"1,360.40",14.26,"14 Dec, 2026","1,190.60",Dec 24 | 15:59
+ALL NSE,SUL01,Sheetal Univers,Stock,Very Bullish,408.45,14.24,"13 Oct, 2026",357.55,Dec 24 | 15:41
+ALL NSE,AAL05,Apsis Aerocom,Stock,Bullish,606.00,14.18,"15 Dec, 2026",530.75,Dec 24 | 15:15
+ALL NSE,DT05,Dynamatic Tech,Stock,Very Bullish,"14,758.00",14.15,"05 Nov, 2026","12,929.00",Dec 24 | 15:50
+ALL NSE,PA09,Proventus Agro,Stock,Bullish,"2,110.00",14.12,"17 Sep, 2026","1,849.00",Dec 24 | 15:41
+ALL NSE,AMP01,Astra Microwave,Stock,Very Bullish,"1,892.50",14.03,"09 Nov, 2026","1,659.70",Dec 24 | 15:59
+ALL NSE,NPBET12978,NPBET,ETF,Bullish,324.43,14.01,"03 Nov, 2026",284.56,Dec 24 | 15:50
+ALL NSE,KOTAK13950,Kotak Nifty 1D,ETF,Very Bullish,"1,139.21",13.90,"29 Jul, 2024","1,000.18",Dec 24 | 15:51
+ALL NSE,BE05,Onix Solar,Stock,Bullish,325.75,13.88,"09 Dec, 2026",286.05,Dec 24 | 15:55
+ALL NSE,CD06,Cyient DLM,Stock,Very Bullish,931.20,13.84,"30 Nov, 2026",818.00,Dec 24 | 15:59
+ALL NSE,HEI,Harsha Engineer,Stock,Very Bullish,509.80,13.78,"17 Dec, 2026",448.05,Dec 24 | 15:57
+ALL NSE,GCS06,GSP Crop Sci,Stock,Very Bullish,541.05,13.62,"27 Nov, 2026",476.20,Dec 24 | 15:51
+ALL NSE,BCP01,Bliss GVS,Stock,Very Bullish,747.50,13.45,"09 Dec, 2026",658.90,Dec 24 | 15:55
+ALL NSE,SANL,Shri Ahimsa,Stock,Very Bullish,485.80,13.40,"02 Dec, 2026",428.40,Dec 24 | 15:50
+ALL NSE,TII02,Tempsens Instru,Stock,Very Bullish,603.90,13.40,"01 Dec, 2026",532.55,Dec 24 | 15:59
+ALL NSE,SOLAR54154,SOLARA ACTIVE P,Stock,Very Bullish,760.90,13.31,"11 Dec, 2026",671.50,Dec 24 | 15:55
+ALL NSE,OEIL,Optimystix Ente,Stock,Bullish,158.10,13.29,"27 Nov, 2026",139.55,Dec 24 | 15:41
+ALL NSE,UAM,Unimech Aerospa,Stock,Very Bullish,"2,001.70",12.96,"04 Nov, 2026","1,772.00",Dec 24 | 15:59
+ALL NSE,BPI,Banco Products,Stock,Bullish,688.00,12.95,"04 Nov, 2026",609.10,Dec 24 | 15:55
+ALL NSE,SS51,Shoppers Stop,Stock,Very Bullish,410.90,12.92,"16 Nov, 2026",363.90,Dec 24 | 15:58
+ALL NSE,HBE02,HDFC NiftyBank,ETF,Bullish,64.88,12.91,"04 Nov, 2026",57.46,Dec 24 | 15:50
+ALL NSE,ATI03,Goyal Aluminium,Stock,Bullish,7.77,12.61,"27 Nov, 2026",6.90,Dec 24 | 15:52
+ALL NSE,YO,Yatra Online,Stock,Very Bullish,101.99,12.45,"07 Dec, 2026",90.70,Dec 24 | 15:51
+ALL NSE,LIL07,LEAP India,Stock,Very Bullish,150.87,12.37,"17 Nov, 2026",134.26,Dec 24 | 15:59
+ALL NSE,GT08,Globesecure,Stock,Very Bullish,13.20,12.34,"18 Dec, 2026",11.75,Dec 24 | 15:41
+ALL NSE,GNC,GROWWCAPM,ETF,Bullish,12.86,11.83,"03 Nov, 2026",11.50,Dec 24 | 15:58
+ALL NSE,OEL,Omnitech Engine,Stock,Very Bullish,660.85,11.78,"03 Dec, 2026",591.20,Dec 24 | 15:53
+ALL NSE,MP18,Menon Pistons,Stock,Very Bullish,77.01,11.61,"09 Nov, 2026",69.00,Dec 24 | 15:50
+ALL NSE,MTL12,Metalic Technof,Stock,Bullish,162.85,11.54,"20 Nov, 2026",146.00,Dec 24 | 15:53
+ALL NSE,ACW,Alembic,Stock,Very Bullish,109.11,11.54,"05 Nov, 2026",97.82,Dec 24 | 15:59
+ALL NSE,AIC02,Panorama Studio,Stock,Very Bullish,66.72,11.48,"08 Dec, 2026",59.85,Dec 24 | 15:51
+ALL NSE,LIQUI23915,LIQUIDBETF,ETF,Very Bullish,"1,114.83",11.38,"18 Nov, 2024","1,000.96",Dec 24 | 15:53
+ALL NSE,PDE,Phantom Digital,Stock,Bullish,102.85,11.25,"07 Dec, 2026",92.45,Dec 24 | 15:41
+ALL NSE,BJL,Bluestone Jewel,Stock,Very Bullish,775.65,11.24,"14 Dec, 2026",697.30,Dec 24 | 15:59
+ALL NSE,EEL04,Encube Ethicals,Stock,Bullish,"1,103.35",11.24,"17 Dec, 2026",991.90,Dec 24 | 15:59
+ALL NSE,MB01,Menon Bearings,Stock,Very Bullish,371.50,10.99,"30 Nov, 2026",334.70,Dec 24 | 15:58
+ALL NSE,SFH,TSF Investments,Stock,Bullish,450.10,10.54,"08 Nov, 2026",407.20,Dec 24 | 15:50
+ALL NSE,CRL02,Corona Remedies,Stock,Very Bullish,"2,613.00",10.50,"04 Dec, 2026","2,364.60",Dec 24 | 15:52
+ALL NSE,SFJ,M K Sons Fine,Stock,Bullish,180.06,10.48,"18 Dec, 2026",162.98,Dec 24 | 15:59
+ALL NSE,EF08,Eureka Forbes,Stock,Very Bullish,404.20,10.38,"06 Nov, 2026",366.20,Dec 24 | 15:52
+ALL NSE,RTL04,Rossell Techsys,Stock,Very Bullish,"1,672.40",10.16,"30 Nov, 2026","1,518.20",Dec 24 | 15:58
+ALL NSE,NHSL,Nephrocare Heal,Stock,Very Bullish,694.40,10.15,"11 Nov, 2026",630.40,Dec 24 | 15:59
+ALL NSE,VPFL76704,Vedant Poly Fab,Stock,Bullish,47.85,10.13,"22 Dec, 2026",43.45,Dec 24 | 15:50
+ALL NSE,SL24,Sacheerome,Stock,Very Bullish,450.70,10.13,"30 Nov, 2026",409.25,Dec 24 | 15:41
+ALL NSE,ZDL,Zenith Drugs,Stock,Very Bullish,46.00,10.05,"08 Dec, 2026",41.80,Dec 24 | 15:41
+ALL NSE,LMW,LMW,Stock,Very Bullish,"18,629.00",10.05,"03 Nov, 2026","16,927.00",Dec 24 | 15:57
+ALL NSE,AL17,Airo Lam,Stock,Very Bullish,103.43,10.01,"03 Nov, 2026",94.02,Dec 24 | 15:50
+ALL NSE,SBP05,Swara Baby,Stock,Bullish,103.12,9.99,"23 Dec, 2026",93.75,Dec 24 | 15:59
+ALL NSE,MMF,MM Forgings,Stock,Bullish,691.80,9.91,"06 Nov, 2026",629.40,Dec 24 | 15:54
+ALL NSE,TTS01,Total Transport,Stock,Very Bullish,88.36,9.87,"10 Dec, 2026",80.42,Dec 24 | 15:50
+ALL NSE,IML03,Integris Medtec,Stock,Bullish,558.85,9.82,"21 Dec, 2026",508.90,Dec 24 | 15:59
+ALL NSE,NRA,NR Agarwal,Stock,Very Bullish,735.20,9.74,"17 Dec, 2026",669.95,Dec 24 | 15:58
+ALL NSE,OFFL,Om Freight,Stock,Very Bullish,125.41,9.58,"25 Nov, 2026",114.45,Dec 24 | 15:57
+ALL NSE,TFC03,TCPL Packaging,Stock,Very Bullish,"4,835.90",9.50,"22 Dec, 2026","4,416.50",Dec 24 | 15:58
+ALL NSE,EIE,Eurotex,Stock,Very Bullish,14.30,9.33,"11 Dec, 2026",13.08,Dec 24 | 15:50
+ALL NSE,SIL31,Striders Impex,Stock,Bullish,57.40,9.33,"26 Nov, 2026",52.50,Dec 24 | 15:41
+ALL NSE,ITD01,Indian Toners,Stock,Bullish,46.84,9.16,"23 Dec, 2026",42.91,Dec 24 | 15:59
+ALL NSE,SII06,SKFINDUS,Stock,Very Bullish,"2,732.10",8.95,"30 Nov, 2026","2,507.70",Dec 24 | 15:54
+ALL NSE,BB,Bharat Bijlee,Stock,Bullish,"2,815.00",8.94,"23 Dec, 2026","2,584.00",Dec 24 | 15:59
+ALL NSE,JSW,JSW Holdings,Stock,Very Bullish,"13,734.00",8.81,"21 Dec, 2026","12,622.00",Dec 24 | 15:56
+ALL NSE,AFF,Apex Frozen,Stock,Very Bullish,352.25,8.77,"07 Dec, 2026",323.85,Dec 24 | 15:56
+ALL NSE,AEL03,Azad Eng,Stock,Very Bullish,"2,784.80",8.69,"01 Dec, 2026","2,562.20",Dec 24 | 15:59
+ALL NSE,IPN08,ICICI PHARMAIET,ETF,Bullish,31.50,8.66,"25 Nov, 2026",28.99,Dec 24 | 15:52
+ALL NSE,CA08,Campus,Stock,Very Bullish,220.17,8.54,"01 Dec, 2026",202.85,Dec 24 | 15:59
+ALL NSE,KIL12,KSH Intl,Stock,Very Bullish,"1,170.40",8.46,"05 Nov, 2026","1,079.15",Dec 24 | 15:59
+ALL NSE,NRB,NRB Bearings,Stock,Very Bullish,512.95,8.35,"30 Nov, 2026",473.40,Dec 24 | 15:54
+ALL NSE,IP07,Indigo Paints,Stock,Bullish,"1,074.40",8.33,"20 Nov, 2026",991.75,Dec 24 | 15:59
+ALL NSE,KKS,G-Tec Jainx,Stock,Bullish,33.40,7.74,"08 Nov, 2026",31.00,Dec 24 | 15:53
+ALL NSE,SFP02,Sawaliya Food,Stock,Bullish,200.00,7.70,"16 Dec, 2026",185.70,Dec 24 | 15:54
+ALL NSE,MN,Modis Navnirman,Stock,Very Bullish,474.20,7.52,"18 Dec, 2026",441.05,Dec 24 | 15:50
+ALL NSE,VCI02,Vinyl Chemicals,Stock,Bullish,266.45,7.43,"07 Dec, 2026",248.02,Dec 24 | 15:52
+ALL NSE,JPI02,Jindal Poly Inv,Stock,Very Bullish,"1,050.10",7.41,"17 Dec, 2026",977.70,Dec 24 | 15:41
+ALL NSE,AF21,Avanti Feeds,Stock,Very Bullish,793.60,7.38,"09 Dec, 2026",739.05,Dec 24 | 15:59
+ALL NSE,SBTPL,Shree Balajee,Stock,Bullish,148.90,7.12,"22 Dec, 2026",139.00,Dec 24 | 15:41
+ALL NSE,VSA,Vaidya Sane,Stock,Very Bullish,168.15,7.10,"03 Dec, 2026",157.00,Dec 24 | 15:41
+ALL NSE,OE,Orbit Exports,Stock,Very Bullish,266.57,7.03,"30 Nov, 2026",249.05,Dec 24 | 15:57
+ALL NSE,PNB04,PNB Gilts,Stock,Very Bullish,86.08,7.00,"04 Dec, 2026",80.45,Dec 24 | 15:53
+ALL NSE,RP13,SHUKRA MEDTECH,Stock,Bullish,102.83,6.98,"07 Dec, 2026",96.12,Dec 24 | 15:59
+ALL NSE,JP08,Jenburkt Pharma,Stock,Bullish,"1,019.95",6.87,"14 Dec, 2026",954.35,Dec 24 | 15:52
+ALL NSE,HCI,Hikal,Stock,Bullish,235.64,6.75,"02 Nov, 2026",220.74,Dec 24 | 15:58
+ALL NSE,KIL09,Kataria Industr,Stock,Very Bullish,145.05,6.73,"08 Dec, 2026",135.90,Dec 24 | 15:41
+ALL NSE,BB03,Banaras Beads,Stock,Bullish,117.33,6.73,"17 Dec, 2026",109.93,Dec 24 | 15:41
+ALL NSE,VGL,Varmora Granito,Stock,Very Bullish,140.57,6.62,"08 Dec, 2026",131.84,Dec 24 | 15:58
+ALL NSE,ALF04,Apoorva Leasing,Stock,Bullish,28.99,6.58,"14 Dec, 2026",27.20,Dec 24 | 15:56
+ALL NSE,GROWW75781,GROWWNET,ETF,Bullish,11.04,6.46,"05 Nov, 2026",10.37,Dec 24 | 15:57
+ALL NSE,DCG,Dharmaj Crop,Stock,Very Bullish,268.15,6.37,"11 Dec, 2026",252.09,Dec 24 | 15:57
+ALL NSE,DPEL,Divine Power,Stock,Bullish,661.55,6.36,"03 Nov, 2026",622.00,Dec 24 | 15:41
+ALL NSE,JKS,Jaykay Ent,Stock,Very Bullish,210.06,6.36,"02 Dec, 2026",197.49,Dec 24 | 15:59
+ALL NSE,RL10,Rentomojo,Stock,Very Bullish,631.35,6.24,"30 Nov, 2026",594.25,Dec 24 | 15:55
+ALL NSE,AI77,Aeroflex Ind.,Stock,Very Bullish,531.10,5.98,"18 Dec, 2026",501.15,Dec 24 | 15:59
+ALL NSE,MODEF24944,MO Defence,ETF,Very Bullish,107.15,5.92,"27 Nov, 2026",101.16,Dec 24 | 15:56
+ALL NSE,M11,MOIL,Stock,Very Bullish,237.87,5.90,"03 Dec, 2026",224.62,Dec 24 | 15:57
+ALL NSE,SBI30,SBI Defence,ETF,Bullish,81.21,5.87,"26 Nov, 2026",76.71,Dec 24 | 15:50
+ALL NSE,NGL,NGL Fine Chem,Stock,Very Bullish,"3,083.00",5.85,"08 Dec, 2026","2,912.50",Dec 24 | 15:56
+ALL NSE,MOMID75781,MOMIDMTM,ETF,Bullish,64.69,5.77,"03 Nov, 2026",61.16,Dec 24 | 15:51
+ALL NSE,GROWW25758,Groww Defence,ETF,Very Bullish,97.50,5.70,"27 Nov, 2026",92.24,Dec 24 | 15:54
+ALL NSE,JEP01,JAYKAY ENT PP,Stock,Bullish,169.25,5.69,"09 Dec, 2026",160.14,Dec 24 | 15:52
+ALL NSE,KDS,Kandarp Digi,Stock,Bullish,78.10,5.61,"09 Dec, 2026",73.95,Dec 24 | 15:41
+ALL NSE,MRO,MRO-TEK NETWORK,Stock,Very Bullish,100.23,5.61,"11 Dec, 2026",94.91,Dec 24 | 15:52
+ALL NSE,MS01,Bajaj Nivesh,Stock,Bullish,"12,777.00",5.60,"19 Nov, 2026","12,099.00",Dec 24 | 15:50
+ALL NSE,MAB01,MA Defence ETF,ETF,Bullish,81.21,5.60,"08 Nov, 2026",76.90,Dec 24 | 15:50
+ALL NSE,EEL02,Ecoline Exim,Stock,Very Bullish,182.00,5.42,"16 Dec, 2026",172.65,Dec 24 | 15:41
+ALL NSE,SHS02,Shri Hare-Krish,Stock,Bullish,32.15,5.41,"11 Dec, 2026",30.50,Dec 24 | 15:41
+ALL NSE,BI06,Bhartiya Inter,Stock,Bullish,"1,117.40",5.32,"30 Nov, 2026","1,061.00",Dec 24 | 15:41
+ALL NSE,EMI,P&G Health,Stock,Very Bullish,"5,775.00",5.21,"27 Oct, 2026","5,489.00",Dec 24 | 15:51
+ALL NSE,RNP01,Shree Rama News,Stock,Very Bullish,31.49,5.11,"08 Dec, 2026",29.96,Dec 24 | 15:50
+ALL NSE,GHC,Guj Heavy Chem,Stock,Very Bullish,459.35,5.01,"07 Dec, 2026",437.45,Dec 24 | 15:59
+ALL NSE,MC03,Mangalam Cement,Stock,Very Bullish,988.00,4.97,"21 Dec, 2026",941.25,Dec 24 | 15:58
+ALL NSE,IGE02,Inox Green Ener,Stock,Bullish,121.82,4.96,"18 Dec, 2026",116.06,Dec 24 | 15:59
+ALL NSE,PISL01,Polysil Irrigat,Stock,Bullish,33.95,4.95,"23 Dec, 2026",32.35,Dec 24 | 15:50
+ALL NSE,SII03,Supreme Infra,Stock,Bullish,62.70,4.85,"18 Dec, 2026",59.80,Dec 24 | 15:51
+ALL NSE,ST08,Suyog Tele,Stock,Bullish,573.35,4.82,"16 Dec, 2026",547.00,Dec 24 | 15:59
+ALL NSE,GROWW75608,GROWWMOM50,ETF,Very Bullish,11.11,4.71,"04 Nov, 2026",10.61,Dec 24 | 15:59
+ALL NSE,AET02,Advanced Enzyme,Stock,Very Bullish,302.40,4.69,"16 Dec, 2026",288.85,Dec 24 | 15:55
+ALL NSE,VI01,Vadilal Ind,Stock,Very Bullish,"7,801.00",4.61,"30 Nov, 2026","7,457.00",Dec 24 | 15:51
+ALL NSE,HGE,Healthcare Glob,Stock,Very Bullish,656.55,4.60,"22 Dec, 2026",627.70,Dec 24 | 15:53
+ALL NSE,IFB02,IFB Industries,Stock,Very Bullish,"1,200.90",4.60,"03 Dec, 2026","1,148.10",Dec 24 | 15:56
+ALL NSE,MT14,MTAR,Stock,Very Bullish,"7,366.50",4.53,"01 Dec, 2026","7,047.50",Dec 24 | 15:57
+ALL NSE,MO02,Digispice Tech,Stock,Bullish,16.65,4.52,"16 Dec, 2026",15.93,Dec 24 | 15:57
+ALL NSE,ETL02,Emkay Tools,Stock,Very Bullish,"1,190.00",4.48,"16 Dec, 2026","1,139.00",Dec 24 | 15:41
+ALL NSE,SPR01,SPR Auto Techno,Stock,Very Bullish,"4,530.10",4.43,"11 Dec, 2026","4,337.90",Dec 24 | 15:59
+ALL NSE,AMCL,ANB Metal Cast,Stock,Very Bullish,417.60,4.32,"02 Nov, 2026",400.30,Dec 24 | 15:41
+ALL NSE,RB04,Rossari,Stock,Very Bullish,458.75,4.30,"09 Dec, 2026",439.85,Dec 24 | 15:59
+ALL NSE,UPH,UP Hotels,Stock,Bullish,"1,574.90",4.30,"08 Dec, 2026","1,510.00",Dec 24 | 15:41
+ALL NSE,A14,P E Analytics,Stock,Very Bullish,203.30,4.26,"10 Dec, 2026",195.00,Dec 24 | 15:41
+ALL NSE,T02,Texmaco Infra,Stock,Very Bullish,130.35,4.25,"21 Dec, 2026",125.03,Dec 24 | 15:56
+ALL NSE,PETL,Protean eGov,Stock,Very Bullish,710.35,4.25,"16 Dec, 2026",681.40,Dec 24 | 15:59
+ALL NSE,ZHC,Zota Health Car,Stock,Very Bullish,"1,379.80",4.21,"11 Nov, 2026","1,324.00",Dec 24 | 15:55
+ALL NSE,CGV,CG-Vak Software,Stock,Bullish,155.22,4.19,"23 Dec, 2026",148.98,Dec 24 | 15:41
+ALL NSE,DC05,Diamond Power,Stock,Bullish,397.90,4.18,"04 Dec, 2026",381.95,Dec 24 | 15:59
+ALL NSE,CMPDIL,Central Mine,Stock,Very Bullish,216.89,4.16,"15 Dec, 2026",208.23,Dec 24 | 15:59
+ALL NSE,CRI01,Cantabil Retail,Stock,Bullish,262.86,4.12,"25 Nov, 2026",252.45,Dec 24 | 15:56
+ALL NSE,SS57,Sahana Systems,Stock,Very Bullish,"1,064.25",3.91,"22 Dec, 2026","1,024.25",Dec 24 | 15:50
+ALL NSE,KR06,Keystone Real,Stock,Very Bullish,415.80,3.74,"17 Dec, 2026",400.80,Dec 24 | 15:54
+ALL NSE,JN02,Jayaswal Neco,Stock,Very Bullish,95.90,3.70,"03 Dec, 2026",92.48,Dec 24 | 15:59
+ALL NSE,YIL01,Yasho Ind.,Stock,Very Bullish,"3,741.00",3.62,"22 Dec, 2026","3,610.40",Dec 24 | 15:58
+ALL NSE,CAR,CARE Ratings,Stock,Very Bullish,"1,694.80",3.60,"08 Dec, 2026","1,635.90",Dec 24 | 15:56
+ALL NSE,SL,Superhouse,Stock,Bullish,162.56,3.56,"16 Nov, 2026",156.97,Dec 24 | 15:41
+ALL NSE,MOMEN25606,MO N500M50ETF,ETF,Very Bullish,54.74,3.52,"04 Nov, 2026",52.88,Dec 24 | 15:55
+ALL NSE,GLS01,Alivus Life,Stock,Very Bullish,"1,499.90",3.48,"18 Dec, 2026","1,449.40",Dec 24 | 15:59
+ALL NSE,WF03,Wonder Elect.,Stock,Very Bullish,95.32,3.40,"23 Dec, 2026",92.19,Dec 24 | 15:50
+ALL NSE,KSC01,Kaveri Seed,Stock,Bullish,781.30,3.40,"23 Dec, 2026",755.60,Dec 24 | 15:59
+ALL NSE,SCI05,Sudarshan Chem,Stock,Very Bullish,"1,171.60",3.35,"18 Dec, 2026","1,133.60",Dec 24 | 15:55
+ALL NSE,UC06,Unihealth Hospi,Stock,Very Bullish,550.00,3.33,"14 Dec, 2026",532.30,Dec 24 | 15:50
+ALL NSE,API07,Agro Phos India,Stock,Very Bullish,23.41,3.31,"14 Dec, 2026",22.66,Dec 24 | 15:56
+ALL NSE,HT,HT Media,Stock,Very Bullish,24.66,3.27,"17 Dec, 2026",23.88,Dec 24 | 15:58
+ALL NSE,W06,D P Wires,Stock,Very Bullish,184.58,3.26,"02 Dec, 2026",178.75,Dec 24 | 15:41
+ALL NSE,MDL02,Molbio Diagnost,Stock,Very Bullish,"1,497.20",3.23,"22 Dec, 2026","1,450.40",Dec 24 | 15:55
+ALL NSE,JHL,Juniper Hotels,Stock,Very Bullish,214.21,3.22,"15 Dec, 2026",207.52,Dec 24 | 15:58
+ALL NSE,SNL04,STL Networks,Stock,Very Bullish,45.78,3.06,"23 Dec, 2026",44.42,Dec 24 | 15:57
+ALL NSE,MTC03,Markolines,Stock,Very Bullish,171.50,3.03,"18 Dec, 2026",166.46,Dec 24 | 15:55
+ALL NSE,AON,AONETMMQ50,ETF,Bullish,10.27,3.01,"05 Nov, 2026",9.97,Dec 24 | 15:50
+ALL NSE,RCDL,Rajgor Castor,Stock,Very Bullish,20.65,2.99,"21 Dec, 2026",20.05,Dec 24 | 15:41
+ALL NSE,SMPL,Saakshi Medtech,Stock,Very Bullish,367.55,2.98,"18 Dec, 2026",356.90,Dec 24 | 15:52
+ALL NSE,DPA01,D. P. Abhushan,Stock,Very Bullish,"2,006.90",2.93,"07 Dec, 2026","1,949.80",Dec 24 | 15:56
+ALL NSE,LI05,Lumax Inds,Stock,Very Bullish,"5,693.50",2.91,"22 Dec, 2026","5,532.50",Dec 24 | 15:57
+ALL NSE,MSF,Scan Steels,Stock,Bullish,50.70,2.90,"18 Dec, 2026",49.27,Dec 24 | 15:50
+ALL NSE,LTM,Loyal Textiles,Stock,Very Bullish,230.78,2.88,"30 Nov, 2026",224.31,Dec 24 | 15:50
+ALL NSE,AM,Arvind,Stock,Very Bullish,544.40,2.78,"09 Dec, 2026",529.65,Dec 24 | 15:59
+ALL NSE,RI21,Rubfila Intl,Stock,Very Bullish,61.82,2.78,"03 Dec, 2026",60.15,Dec 24 | 15:59
+ALL NSE,PS20,Prataap Snacks ,Stock,Bullish,"1,080.00",2.65,"17 Dec, 2026","1,052.10",Dec 24 | 15:52
+ALL NSE,MBF01,Mrs. Bectors,Stock,Very Bullish,229.16,2.62,"18 Dec, 2026",223.31,Dec 24 | 15:57
+ALL NSE,DSS03,R M Drip Spri,Stock,Very Bullish,20.74,2.57,"23 Dec, 2026",20.22,Dec 24 | 15:57
+ALL NSE,BK,Birla Precision,Stock,Bullish,50.48,2.41,"23 Dec, 2026",49.29,Dec 24 | 15:51
+ALL NSE,SSG02,Shreeji Shippin,Stock,Very Bullish,938.30,2.35,"17 Dec, 2026",916.75,Dec 24 | 15:59
+ALL NSE,PPL06,Premium Plast,Stock,Very Bullish,45.00,2.27,"09 Dec, 2026",44.00,Dec 24 | 15:41
+ALL NSE,MBP02,Mindspace REIT,Stock,Very Bullish,509.48,2.25,"09 Dec, 2026",498.28,Dec 24 | 15:52
+ALL NSE,SP24,Suven Life Sci,Stock,Bullish,292.70,2.24,"21 Dec, 2026",286.30,Dec 24 | 15:58
+ALL NSE,CLL01,Curis Lifescien,Stock,Bullish,150.25,2.21,"18 Dec, 2026",147.00,Dec 24 | 15:50
+ALL NSE,JL,Jyothy Labs,Stock,Bullish,203.40,2.10,"05 Nov, 2026",199.22,Dec 24 | 15:59
+ALL NSE,BI27,Brahma Infra,Stock,Bullish,167.68,2.09,"18 Dec, 2026",164.24,Dec 24 | 15:41
+ALL NSE,DML03,DJ Mediaprint,Stock,Bullish,75.89,2.04,"11 Dec, 2026",74.37,Dec 24 | 15:53
+ALL NSE,UO01,Manbro Ind,Stock,Bullish,45.23,2.03,"21 Dec, 2026",44.33,Dec 24 | 15:41
+ALL NSE,BWL02,Blue Water Logi,Stock,Very Bullish,530.80,2.02,"23 Dec, 2026",520.30,Dec 24 | 15:58
+ALL NSE,AHT02,ANANTAM,Stock,Very Bullish,105.72,1.95,"30 Nov, 2026",103.70,Dec 24 | 15:50
+ALL NSE,GLS,Good Luck,Stock,Bullish,525.80,1.88,"21 Dec, 2026",516.10,Dec 24 | 15:58
+ALL NSE,ARL,Atal,Stock,Bullish,14.62,1.88,"23 Dec, 2026",14.35,Dec 24 | 15:57
+ALL NSE,SP37,SMS Pharma,Stock,Very Bullish,505.70,1.80,"01 Dec, 2026",496.75,Dec 24 | 15:56
+ALL NSE,HEP,HPL Electric & ,Stock,Bullish,293.37,1.72,"10 Dec, 2026",288.40,Dec 24 | 15:57
+ALL NSE,HMR,Sanofi India,Stock,Very Bullish,"3,341.90",1.71,"01 Dec, 2026","3,285.60",Dec 24 | 15:55
+ALL NSE,IFL01,Inspire Films,Stock,Very Bullish,12.50,1.63,"15 Dec, 2026",12.30,Dec 24 | 15:50
+ALL NSE,RE09,Religare Enterp,Stock,Very Bullish,232.44,1.54,"18 Dec, 2026",228.92,Dec 24 | 15:56
+ALL NSE,E09,SJS Enterprises,Stock,Very Bullish,"2,166.50",1.49,"11 Dec, 2026","2,134.60",Dec 24 | 15:59
+ALL NSE,RSL06,Nipp Nifty8-13,ETF,Very Bullish,29.89,1.49,"03 Nov, 2026",29.45,Dec 24 | 15:56
+ALL NSE,NT02,EQUIPPP,Stock,Bullish,21.79,1.44,"14 Dec, 2026",21.48,Dec 24 | 15:50
+ALL NSE,GSL10,Gopal Snacks,Stock,Very Bullish,277.80,1.42,"18 Dec, 2026",273.90,Dec 24 | 15:51
+ALL NSE,DD02,Dodla,Stock,Very Bullish,"1,090.80",1.39,"22 Dec, 2026","1,075.80",Dec 24 | 15:55
+ALL NSE,TI02,Tanfac Ind,Stock,Very Bullish,"3,413.80",1.39,"13 Oct, 2026","3,367.05",Dec 24 | 15:55
+ALL NSE,TCM,21st Cen Mgt,Stock,Very Bullish,50.96,1.39,"16 Dec, 2026",50.26,Dec 24 | 15:41
+ALL NSE,CUBEI15078,CUBEINVIT,Stock,Very Bullish,155.10,1.38,"14 Dec, 2026",152.99,Dec 24 | 15:52
+ALL NSE,ML14,Midwest,Stock,Bullish,"1,051.10",1.36,"23 Dec, 2026","1,036.95",Dec 24 | 15:57
+ALL NSE,CT05,Cubex Tubings,Stock,Very Bullish,224.68,1.36,"16 Dec, 2026",221.66,Dec 24 | 15:56
+ALL NSE,NPL04,Neptune Petroch,Stock,Bullish,187.00,1.36,"23 Dec, 2026",184.50,Dec 24 | 15:41
+ALL NSE,AM07,Ashapura Mine,Stock,Bullish,426.80,1.32,"23 Dec, 2026",421.25,Dec 24 | 15:56
+ALL NSE,SRT02,Shree Ram Twist,Stock,Very Bullish,37.68,1.29,"18 Dec, 2026",37.20,Dec 24 | 15:53
+ALL NSE,BC17,Bigbloc Constru,Stock,Bullish,34.53,1.26,"23 Dec, 2026",34.10,Dec 24 | 15:54
+ALL NSE,NIE05,Nipp Nifty 5yr,ETF,Very Bullish,66.42,1.17,"04 Nov, 2026",65.65,Dec 24 | 15:56
+ALL NSE,S06,Steelcast,Stock,Very Bullish,363.65,1.11,"22 Dec, 2026",359.65,Dec 24 | 15:57
+ALL NSE,ADP,Aarey Drugs,Stock,Bullish,112.97,1.09,"09 Dec, 2026",111.75,Dec 24 | 15:56
+ALL NSE,NPR01,Nicco Parks,Stock,Bullish,71.61,1.06,"11 Dec, 2026",70.86,Dec 24 | 15:41
+ALL NSE,AHL01,Anlon Healthcar,Stock,Bullish,26.63,1.06,"22 Dec, 2026",26.35,Dec 24 | 15:56
+ALL NSE,VO04,Vinny Overseas,Stock,Very Bullish,0.98,1.03,"18 Dec, 2026",0.97,Dec 24 | 15:57
+ALL NSE,PL,Pitti Engineeri,Stock,Bullish,925.75,0.93,"22 Dec, 2026",917.20,Dec 24 | 15:56
+ALL NSE,BS15,Borosil Sci,Stock,Very Bullish,114.85,0.88,"16 Dec, 2026",113.85,Dec 24 | 15:57
+ALL NSE,RTA,Ravindra Energy,Stock,Bullish,140.63,0.88,"23 Dec, 2026",139.40,Dec 24 | 15:57
+ALL NSE,JGE,Juniper Green,Stock,Bullish,252.47,0.88,"18 Dec, 2026",250.27,Dec 24 | 15:57
+ALL NSE,PEL06,Positron Energy,Stock,Very Bullish,269.45,0.82,"23 Dec, 2026",267.25,Dec 24 | 15:41
+ALL NSE,NIC,FARBEES,ETF,Bullish,136.00,0.82,"23 Dec, 2026",134.89,Dec 24 | 15:50
+ALL NSE,OC04,Oricon Ent,Stock,Very Bullish,57.32,0.74,"11 Dec, 2026",56.90,Dec 24 | 15:53
+ALL NSE,VIT02,Vinyas Innovati,Stock,Very Bullish,"1,532.60",0.72,"18 Dec, 2026","1,521.65",Dec 24 | 15:50
+ALL NSE,NIF1022524,UTI NIF10GETF,ETF,Very Bullish,26.75,0.72,"03 Dec, 2026",26.56,Dec 24 | 15:50
+ALL NSE,LIC05,LIC G-sec LT,ETF,Very Bullish,29.41,0.72,"04 Nov, 2026",29.20,Dec 24 | 15:50
+ALL NSE,IPN01,Ipru Nifty5yr,ETF,Very Bullish,66.70,0.69,"20 Nov, 2026",66.24,Dec 24 | 15:50
+ALL NSE,ZN8,Zero 8-13Y Gsec,ETF,Very Bullish,30.49,0.59,"08 Dec, 2026",30.31,Dec 24 | 15:57
+ALL NSE,SMALL75174,SMALLGROWW,ETF,Very Bullish,49.15,0.51,"23 Dec, 2026",48.90,Dec 24 | 15:50
+ALL NSE,JE04,Jash Engineerin,Stock,Very Bullish,543.55,0.46,"03 Dec, 2026",541.05,Dec 24 | 15:53
+ALL NSE,JP11,Jindal Photo,Stock,Very Bullish,"1,111.00",0.43,"18 Dec, 2026","1,106.20",Dec 24 | 15:41
+ALL NSE,SBI28,SBI Nifty 10 yr,ETF,Very Bullish,264.29,0.42,"03 Dec, 2026",263.19,Dec 24 | 15:50
+ALL NSE,MS22,MPDL,Stock,Bullish,26.94,0.41,"15 Dec, 2026",26.83,Dec 24 | 15:41
+ALL NSE,ABGSE24404,ABGSEC,Stock,Very Bullish,115.05,0.31,"06 Nov, 2026",114.70,Dec 24 | 15:50
+ALL NSE,KI02,Kamanwala,Stock,Very Bullish,17.49,0.29,"18 Dec, 2026",17.44,Dec 24 | 15:54
+ALL NSE,BHI,Indus Infra Tru,Stock,Bullish,130.60,0.27,"01 Dec, 2026",130.25,Dec 24 | 15:57
+ALL NSE,AGS01,Akiko Global,Stock,Bullish,428.60,0.25,"01 Dec, 2026",427.55,Dec 24 | 15:41
+ALL NSE,DP09,Dhabriya Poly,Stock,Bullish,498.35,0.23,"21 Dec, 2026",497.20,Dec 24 | 15:41
+ALL NSE,HT01,Hexa Tradex,Stock,Bullish,158.24,0.22,"11 Dec, 2026",157.89,Dec 24 | 15:59
+ALL NSE,SDL02,Suraksha Diagno,Stock,Bullish,313.60,0.22,"21 Dec, 2026",312.90,Dec 24 | 15:55
+ALL NSE,MOGSE1507,MO Nifty5Y Gsec,ETF,Very Bullish,65.50,0.21,"03 Dec, 2026",65.36,Dec 24 | 15:50
+ALL NSE,FI12,Foseco India,Stock,Bullish,"6,072.00",0.20,"23 Dec, 2026","6,060.00",Dec 24 | 15:54
+ALL NSE,GSEC124847,GSEC10ABSL,ETF,Bullish,112.06,0.14,"18 Nov, 2026",111.90,Dec 24 | 15:50
+ALL NSE,OPL01,OBSC Perfection,Stock,Very Bullish,828.00,0.12,"14 Dec, 2026",827.00,Dec 24 | 15:41
+ALL NSE,LS07,Lagnam Spintex ,Stock,Very Bullish,85.96,0.08,"23 Dec, 2026",85.89,Dec 24 | 15:57
+ALL NSE,VI10,BRAHM VIRAT IND,Stock,Bullish,438.90,0.00,"24 Dec, 2026",438.90,Dec 24 | 15:41
+ALL NSE,IT08,INTERISE TRUST,Stock,Bullish,109.00,0.00,"24 Dec, 2026",109.00,Dec 24 | 15:51
+ALL NSE,RR01,Raj Rayon Ind,Stock,Bullish,21.47,0.00,"24 Dec, 2026",21.47,Dec 24 | 15:51
+ALL NSE,SFL14,Shreyas Fabtech,Stock,Bullish,78.40,0.00,"24 Dec, 2026",78.40,Dec 24 | 15:41
+ALL NSE,VPT02,Viviana Power,Stock,Bullish,731.75,0.00,"24 Dec, 2026",731.75,Dec 24 | 15:59
+ALL NSE,SEI03,Paisalo Digital,Stock,Bullish,75.64,0.00,"24 Dec, 2026",75.64,Dec 24 | 15:56
+ALL NSE,IR05,Indoco Remedies,Stock,Very Bullish,250.39,0.00,"24 Dec, 2026",250.39,Dec 24 | 15:59
+ALL NSE,MHI01,Mehta Hitech,Stock,Bullish,248.31,0.00,"24 Dec, 2026",248.31,Dec 24 | 15:59
+ALL NSE,VE07,Vascon Engineer,Stock,Bullish,32.50,0.00,"24 Dec, 2026",32.50,Dec 24 | 15:59
+ALL NSE,LIL05,Lamosaic India,Stock,Bullish,49.50,0.00,"24 Dec, 2026",49.50,Dec 24 | 15:51
+ALL NSE,PCL03,Prasol Chemical,Stock,Bullish,761.35,0.00,"24 Dec, 2026",761.35,Dec 24 | 15:50
+ALL NSE,NST02,Nexus Select,Stock,Very Bullish,163.93,0.00,"24 Dec, 2026",163.93,Dec 24 | 15:56
+ALL NSE,TNP,Tamil Newsprint,Stock,Bullish,136.25,0.00,"24 Dec, 2026",136.25,Dec 24 | 15:59
+ALL NSE,RP25,Ruchira Papers,Stock,Bullish,98.63,0.00,"24 Dec, 2026",98.63,Dec 24 | 15:51
+ALL NSE,LIQUI19705,SBI 1D Rate,ETF,Bullish,"1,000.00",0.00,"09 Nov, 2026",999.99,Dec 24 | 15:41
+ALL NSE,ERL,Exim Routes,Stock,Bullish,82.45,0.00,"24 Dec, 2026",82.45,Dec 24 | 15:50
+ALL NSE,RMM,Mohite Ind,Stock,Bullish,2.45,0.00,"24 Dec, 2026",2.45,Dec 24 | 15:59
+ALL NSE,CI45,Cadsys India,Stock,Bullish,44.80,0.00,"24 Dec, 2026",44.80,Dec 24 | 15:41
+ALL NSE,RM07,Rane Madras,Stock,Bullish,"1,139.90",0.00,"24 Dec, 2026","1,139.90",Dec 24 | 15:54
+ALL NSE,RRL03,Regaal Resource,Stock,Very Bullish,105.68,0.00,"24 Dec, 2026",105.68,Dec 24 | 15:59
+ALL NSE,SP44,Swastik Pipe,Stock,Bullish,15.75,0.00,"24 Dec, 2026",15.75,Dec 24 | 15:51
+ALL NSE,OT,Onward Tech,Stock,Bullish,356.50,0.00,"24 Dec, 2026",356.50,Dec 24 | 15:50
+ALL NSE,IHL02,Influx Health,Stock,Bullish,270.00,0.00,"21 Dec, 2026",270.00,Dec 24 | 15:56
+ALL NSE,PB,Panacea Biotec,Stock,Very Bullish,370.45,0.00,"24 Dec, 2026",370.45,Dec 24 | 15:59
+ALL NSE,IHL03,Incred Holdings,Stock,Bullish,147.99,0.00,"24 Dec, 2026",147.99,Dec 24 | 15:56
+ALL NSE,SIHL,Shah Investors ,Stock,Bullish,138.91,0.00,"24 Dec, 2026",138.91,Dec 24 | 15:57
+ALL NSE,MS02,Mah Seamless,Stock,Bullish,534.15,0.00,"24 Dec, 2026",534.15,Dec 24 | 15:58
+ALL NSE,KE9,Karma Energy,Stock,Bullish,34.50,0.00,"24 Dec, 2026",34.50,Dec 24 | 15:59
+ALL NSE,KET,Kabra Extrusion,Stock,Very Bullish,773.65,0.00,"24 Dec, 2026",773.65,Dec 24 | 15:56
+ALL NSE,RM,Rane Holdings,Stock,Very Bullish,"1,520.50",0.00,"24 Dec, 2026","1,520.50",Dec 24 | 15:56
+ALL NSE,RTN,Raj Television,Stock,Bullish,8.10,0.00,"24 Dec, 2026",8.10,Dec 24 | 15:56
+ALL NSE,BR01,Bharat Rasayan,Stock,Bullish,914.45,0.00,"24 Dec, 2026",914.45,Dec 24 | 15:59
+ALL NSE,TLI01,Tiger Logistics,Stock,Very Bullish,32.52,0.00,"24 Dec, 2026",32.52,Dec 24 | 15:50
+ALL NSE,SE,Swaraj Engines,Stock,Bullish,"3,503.50",0.00,"24 Dec, 2026","3,503.50",Dec 24 | 15:53
+ALL NSE,VO01,Vinati Organics,Stock,Bullish,"1,171.10",0.00,"24 Dec, 2026","1,171.10",Dec 24 | 15:59
+ALL NSE,SL22,Sanstar,Stock,Bullish,97.50,0.00,"24 Dec, 2026",97.50,Dec 24 | 15:50
+ALL NSE,SSW01,Steel Str Wheel,Stock,Bullish,475.85,0.00,"24 Dec, 2026",475.85,Dec 24 | 15:59
+ALL NSE,FCL01,Fusion CX,Stock,Bullish,284.25,0.00,"24 Dec, 2026",284.25,Dec 24 | 15:53
+ALL NSE,AME02,A2Z Infra Eng,Stock,Bullish,13.93,0.00,"24 Dec, 2026",13.93,Dec 24 | 15:50
+ALL NSE,WCP,West Coast Pap,Stock,Bullish,675.20,0.00,"24 Dec, 2026",675.20,Dec 24 | 15:57
+ALL NSE,HFL,HF,Stock,Bullish,560.10,0.00,"24 Dec, 2026",560.10,Dec 24 | 15:53
+ALL NSE,HFP,HD Fire Protect,Stock,Bullish,309.95,0.00,"24 Dec, 2026",309.95,Dec 24 | 15:57
+ALL NSE,NSL05,Newmalayalam,Stock,Bullish,27.00,0.00,"21 Dec, 2026",27.00,Dec 24 | 15:41
+ALL NSE,IID,Arshiya,Stock,Bullish,0.93,0.00,"24 Dec, 2026",0.93,Dec 24 | 15:54
+ALL NSE,SH07,Supreme Holding,Stock,Bullish,32.91,0.00,"24 Dec, 2026",32.91,Dec 24 | 15:57
+ALL NSE,CPI05,Control Print,Stock,Very Bullish,626.90,0.00,"24 Dec, 2026",626.90,Dec 24 | 15:52
+ALL NSE,AIIL,ARC Insulation,Stock,Bullish,33.10,0.00,"24 Dec, 2026",33.10,Dec 24 | 15:57
+ALL NSE,DCMNV54272,DNL,Stock,Bullish,170.94,0.00,"24 Dec, 2026",170.94,Dec 24 | 15:41
+ALL NSE,VHL01,Ventive Hospita,Stock,Bullish,554.00,0.00,"24 Dec, 2026",554.00,Dec 24 | 15:57
+ALL NSE,DBI,DB (Int) Stock,Stock,Bullish,31.92,0.00,"24 Dec, 2026",31.92,Dec 24 | 15:57
+ALL NSE,DBS,Lancor Holdings,Stock,Bullish,28.63,0.00,"24 Dec, 2026",28.63,Dec 24 | 15:57
+ALL NSE,SNL03,Spunweb Nonwove,Stock,Bullish,113.00,0.00,"24 Dec, 2026",113.00,Dec 24 | 15:55
+ALL NSE,SA04,Shilpa,Stock,Very Bullish,955.25,-0.09,"14 Dec, 2026",956.10,Dec 24 | 15:58
+ALL NSE,BPO,Bagmane Prime,Stock,Very Bullish,107.86,-0.14,"21 Dec, 2026",108.01,Dec 24 | 15:59
+ALL NSE,LDL01,Laxmi Dental,Stock,Bullish,205.86,-0.16,"09 Dec, 2026",206.20,Dec 24 | 15:50
+ALL NSE,MHH,Mohini Health &,Stock,Bullish,28.65,-0.17,"23 Dec, 2026",28.70,Dec 24 | 15:41
+ALL NSE,CA09,Crayons,Stock,Bullish,29.85,-0.17,"23 Dec, 2026",29.90,Dec 24 | 15:41
+ALL NSE,BD04,Beta Drugs,Stock,Bullish,"1,798.50",-0.18,"18 Dec, 2026","1,801.80",Dec 24 | 15:51
+ALL NSE,NAC02,Ndr Auto Compon,Stock,Very Bullish,749.85,-0.20,"21 Dec, 2026",751.35,Dec 24 | 15:59
+ALL NSE,RRM01,Raghav Producti,Stock,Very Bullish,"1,995.40",-0.21,"23 Dec, 2026","1,999.60",Dec 24 | 15:55
+ALL NSE,NP,Navneet,Stock,Very Bullish,124.75,-0.21,"21 Dec, 2026",125.01,Dec 24 | 15:53
+ALL NSE,HEL01,Hy-Tech Eng,Stock,Bullish,77.93,-0.23,"18 Dec, 2026",78.11,Dec 24 | 15:58
+ALL NSE,GAIL01,Green Asia Impe,Stock,Bullish,75.00,-0.33,"22 Dec, 2026",75.25,Dec 24 | 15:58
+ALL NSE,VPT01,Venus Pipes,Stock,Bullish,"1,808.00",-0.40,"21 Dec, 2026","1,815.30",Dec 24 | 15:53
+ALL NSE,VISL,Vraj Iron,Stock,Very Bullish,127.95,-0.51,"10 Dec, 2026",128.61,Dec 24 | 15:52
+ALL NSE,CESCV54233,RPSG VENTURES,Stock,Very Bullish,868.70,-0.53,"10 Dec, 2026",873.35,Dec 24 | 15:50
+ALL NSE,MU,Mayur Uniquoter,Stock,Bullish,680.40,-0.53,"23 Dec, 2026",684.05,Dec 24 | 15:56
+ALL NSE,HIP,HEC Infra Proje,Stock,Bullish,103.87,-0.60,"24 Dec, 2026",104.50,Dec 24 | 15:41
+ALL NSE,NC03,Natural Capsule,Stock,Bullish,144.00,-0.63,"23 Dec, 2026",144.92,Dec 24 | 15:15
+ALL NSE,GREEN54285,Greenpanel Ind,Stock,Very Bullish,155.57,-0.66,"23 Dec, 2026",156.60,Dec 24 | 15:56
+ALL NSE,JP02,JagsonpalPharma,Stock,Very Bullish,216.76,-0.71,"23 Dec, 2026",218.31,Dec 24 | 15:59
+ALL NSE,MAGS814938,Mirae Nifty8-13,ETF,Bullish,30.30,-0.75,"11 Dec, 2026",30.53,Dec 24 | 15:50
+ALL NSE,MRI03,MCON Rasayan,Stock,Bullish,38.00,-0.78,"17 Dec, 2026",38.30,Dec 24 | 15:41
+ALL NSE,SCH,Sanofi Consumer,Stock,Bullish,"3,658.80",-0.90,"03 Dec, 2026","3,692.20",Dec 24 | 15:50
+ALL NSE,SE31,Shera Energy,Stock,Bullish,171.00,-1.16,"24 Dec, 2026",173.00,Dec 24 | 15:41
+ALL NSE,GKW,GKW,Stock,Very Bullish,"1,659.20",-1.17,"17 Dec, 2026","1,678.90",Dec 24 | 15:54
+ALL NSE,AL20,Aequs,Stock,Very Bullish,235.11,-1.20,"21 Dec, 2026",237.97,Dec 24 | 15:59
+ALL NSE,BBR,Agarwal Ind,Stock,Bullish,397.30,-1.33,"18 Dec, 2026",402.65,Dec 24 | 15:53
+ALL NSE,BCL11,BAG Convergence,Stock,Very Bullish,111.90,-1.37,"23 Dec, 2026",113.45,Dec 24 | 15:54
+ALL NSE,PEE01,Parth Elec,Stock,Very Bullish,499.00,-1.43,"16 Dec, 2026",506.25,Dec 24 | 15:41
+ALL NSE,ATE02,TCC CONCEPT,Stock,Very Bullish,44.10,-1.58,"14 Dec, 2026",44.81,Dec 24 | 15:52
+ALL NSE,AMLL,Amagi Media Lab,Stock,Bullish,569.00,-1.61,"22 Dec, 2026",578.30,Dec 24 | 15:52
+ALL NSE,DAL01,Delta Autocorp,Stock,Very Bullish,40.05,-1.72,"22 Dec, 2026",40.75,Dec 24 | 15:50
+ALL NSE,AEL04,Aimtron Electro,Stock,Very Bullish,"1,937.10",-1.75,"23 Dec, 2026","1,971.65",Dec 24 | 15:41
+ALL NSE,MDN,Mishra Dhatu Ni,Stock,Bullish,393.90,-2.03,"21 Dec, 2026",402.05,Dec 24 | 15:59
+ALL NSE,LMS,Lokesh Machines,Stock,Bullish,359.95,-2.07,"15 Dec, 2026",367.55,Dec 24 | 15:54
+ALL NSE,POC,POCL Enterprise,Stock,Bullish,114.08,-2.14,"22 Dec, 2026",116.58,Dec 24 | 15:59
+ALL NSE,SPI16,Saroja Pharma,Stock,Bullish,38.00,-3.18,"09 Dec, 2026",39.25,Dec 24 | 15:41
+ALL NSE,KD08,Krsnaa,Stock,Very Bullish,565.65,-3.28,"18 Dec, 2026",584.85,Dec 24 | 15:58
+ALL NSE,OBC01,OBCL,Stock,Very Bullish,58.32,-3.28,"24 Dec, 2026",60.30,Dec 24 | 15:41
+ALL NSE,EPP,Euro Panel,Stock,Bullish,132.51,-3.36,"21 Dec, 2026",137.12,Dec 24 | 15:50
+ALL NSE,DC04,Diamines Chem,Stock,Very Bullish,246.89,-3.47,"10 Dec, 2026",255.76,Dec 24 | 15:53
+ALL NSE,WIL01,Wakefit Inno,Stock,Very Bullish,147.18,-3.60,"16 Dec, 2026",152.67,Dec 24 | 15:56
+ALL NSE,QFT,Quadrant Future,Stock,Very Bullish,454.90,-3.63,"09 Dec, 2026",472.05,Dec 24 | 15:57
+ALL NSE,TAC,Talbros Auto,Stock,Very Bullish,430.20,-4.02,"22 Dec, 2026",448.20,Dec 24 | 15:54
+ALL NSE,DI16,Fermenta Bio,Stock,Bullish,449.90,-4.35,"17 Dec, 2026",470.35,Dec 24 | 15:50
+ALL NSE,GLF01,Guj Lease Fin,Stock,Bullish,5.67,-4.71,"17 Dec, 2026",5.95,Dec 24 | 15:41
+ALL NSE,MI36,MBL Infra,Stock,Bullish,22.47,-4.91,"11 Dec, 2026",23.63,Dec 24 | 15:41
+ALL NSE,SI74,Shradha Realty,Stock,Bullish,27.01,-5.26,"21 Dec, 2026",28.51,Dec 24 | 15:41
+ALL NSE,MI57,Megatherm Induc,Stock,Very Bullish,251.15,-5.55,"18 Dec, 2026",265.90,Dec 24 | 15:41
+ALL NSE,WCIL,Western Carrier,Stock,Bullish,84.07,-6.31,"21 Dec, 2026",89.73,Dec 24 | 15:56
+ALL NSE,SPI13,Sudarshan,Stock,Bullish,31.88,-6.89,"14 Dec, 2026",34.24,Dec 24 | 15:58
+ALL NSE,SC28,Sunshield Chem,Stock,Bullish,988.05,-7.16,"21 Dec, 2026","1,064.25",Dec 24 | 15:59
+ALL NSE,UL02,Unichem Labs,Stock,Bullish,515.45,-7.65,"17 Dec, 2026",558.15,Dec 24 | 15:58
+ALL NSE,ACP,Arrow Greentech,Stock,Bullish,702.60,-8.85,"16 Dec, 2026",770.80,Dec 24 | 15:58
+ALL NSE,WTIL,Wise Travel,Stock,Bullish,114.35,-9.25,"21 Dec, 2026",126.00,Dec 24 | 15:51
+ALL NSE,DSL02,Digikore Studio,Stock,Bullish,36.25,-9.26,"07 Dec, 2026",39.95,Dec 24 | 15:41
+ALL NSE,RML04,C K K Retail,Stock,Very Bullish,35.10,-9.42,"08 Dec, 2026",38.75,Dec 24 | 15:41
+FNO,BT,Force Motors,Stock,Very Bullish,"26,525.00",52.84,"30 Oct, 2026","17,355.00",Dec 24 | 15:50
+FNO,FEV,FSN E-Co Nykaa,Stock,Very Bullish,375.75,10.71,"27 Oct, 2026",339.40,Dec 24 | 15:53
+MIDCAP,LTS,LT Technology,Stock,Very Bullish,"4,543.80",32.50,"13 Oct, 2026","3,429.20",Dec 24 | 15:54
+SMALLCAP,NR03,Nupur Rec,Stock,Very Bullish,206.21,255.04,"26 May, 2026",58.08,Dec 24 | 15:56
+SMALLCAP,OLL02,OneClick,Stock,Bullish,407.90,121.14,"28 Aug, 2026",184.45,Dec 24 | 15:52
+SMALLCAP,AIAL,Aspire Innova,Stock,Very Bullish,25.50,78.95,"28 Sep, 2026",14.25,Dec 24 | 15:41
+SMALLCAP,CS18,CHEMPLAST SANMA,Stock,Very Bullish,347.55,74.09,"03 Nov, 2026",199.64,Dec 24 | 15:58
+SMALLCAP,BSR02,Baazar Style,Stock,Very Bullish,642.30,64.38,"06 Nov, 2026",390.75,Dec 24 | 15:59
+SMALLCAP,RRL04,Rubicon Res,Stock,Very Bullish,"2,098.70",34.59,"29 Oct, 2026","1,559.30",Dec 24 | 15:55
+SMALLCAP,AI74,Aether Ind,Stock,Very Bullish,"2,084.80",31.11,"09 Nov, 2026","1,590.10",Dec 24 | 15:54
+SMALLCAP,CIL08,Carraro India,Stock,Very Bullish,639.80,27.25,"01 Dec, 2026",502.80,Dec 24 | 15:59
+SMALLCAP,OPO,One Point One,Stock,Very Bullish,94.90,27.21,"27 Nov, 2026",74.60,Dec 24 | 15:57
+SMALLCAP,ADP03,Akums Drugs P,Stock,Very Bullish,960.80,26.96,"27 Nov, 2026",756.75,Dec 24 | 15:58
+SMALLCAP,SE30,Sansera Eng,Stock,Very Bullish,"5,393.20",25.70,"27 Oct, 2026","4,290.60",Dec 24 | 15:56
+SMALLCAP,HCL04,Hindcon Chem,Stock,Very Bullish,32.52,25.61,"11 Nov, 2026",25.89,Dec 24 | 15:53
+SMALLCAP,PEC02,Pritika Eng,Stock,Bullish,83.95,24.46,"07 Oct, 2026",67.45,Dec 24 | 15:41
+SMALLCAP,KSS02,Krishca Strap,Stock,Very Bullish,229.70,19.11,"03 Nov, 2026",192.85,Dec 24 | 15:50
+SMALLCAP,DEL05,Diffusion Eng,Stock,Very Bullish,494.15,17.77,"06 Nov, 2026",419.60,Dec 24 | 15:54
+SMALLCAP,AT23,Avalon Tech,Stock,Very Bullish,"2,375.50",17.72,"03 Dec, 2026","2,017.90",Dec 24 | 15:59
+SMALLCAP,MAN10,MA Healthcare,ETF,Very Bullish,24.82,17.35,"29 Oct, 2026",21.15,Dec 24 | 15:50
+SMALLCAP,MOCAP30065,Mo Cap. Mkt.,ETF,Bullish,61.09,16.76,"02 Nov, 2026",52.32,Dec 24 | 15:59
+SMALLCAP,KGK,Kirloskar Pneum,Stock,Very Bullish,743.80,16.72,"27 Nov, 2026",637.25,Dec 24 | 15:57
+SMALLCAP,GBH,Gr BSEHospital,ETF,Very Bullish,54.70,16.46,"02 Nov, 2026",46.97,Dec 24 | 15:59
+SMALLCAP,PA09,Proventus,Stock,Bullish,"2,110.00",14.12,"17 Sep, 2026","1,849.00",Dec 24 | 15:41
+SMALLCAP,OEIL,Optimystix Ent,Stock,Bullish,158.10,13.29,"27 Nov, 2026",139.55,Dec 24 | 15:41
+SMALLCAP,CA08,Campus Active,Stock,Very Bullish,220.17,8.54,"01 Dec, 2026",202.85,Dec 24 | 15:59
+SMALLCAP,VSA,Vaidya Sane Ayu,Stock,Very Bullish,168.15,7.10,"03 Dec, 2026",157.00,Dec 24 | 15:41
+SMALLCAP,KIL09,Kataria Ind,Stock,Very Bullish,145.05,6.73,"08 Dec, 2026",135.90,Dec 24 | 15:41
+SMALLCAP,MAB01,Mirae Defence,ETF,Bullish,81.21,5.60,"08 Nov, 2026",76.90,Dec 24 | 15:50
+SMALLCAP,IGE02,Inox Green,Stock,Bullish,121.82,4.96,"18 Dec, 2026",116.06,Dec 24 | 15:59
+SMALLCAP,MT14,MTAR Tech,Stock,Very Bullish,"7,366.50",4.53,"01 Dec, 2026","7,047.50",Dec 24 | 15:57
+SMALLCAP,MBF01,Bectors Food,Stock,Very Bullish,229.16,2.62,"18 Dec, 2026",223.31,Dec 24 | 15:57
+SMALLCAP,HEP,HPL Electric ,Stock,Bullish,293.37,1.72,"10 Dec, 2026",288.40,Dec 24 | 15:57
+SMALLCAP,DD02,Dodla Dairy,Stock,Very Bullish,"1,090.80",1.39,"22 Dec, 2026","1,075.80",Dec 24 | 15:55
+SMALLCAP,NPL04,Neptune Petro,Stock,Bullish,187.00,1.36,"23 Dec, 2026",184.50,Dec 24 | 15:41
+SMALLCAP,VIT02,Vinyas,Stock,Very Bullish,"1,532.60",0.72,"18 Dec, 2026","1,521.65",Dec 24 | 15:50
+SMALLCAP,HFL,Hindustan Foods,Stock,Bullish,560.10,0.00,"24 Dec, 2026",560.10,Dec 24 | 15:53
+SMALLCAP,MHH,Mohini Health,Stock,Bullish,28.65,-0.17,"23 Dec, 2026",28.70,Dec 24 | 15:41
+SMALLCAP,CA09,Crayons Advert,Stock,Bullish,29.85,-0.17,"23 Dec, 2026",29.90,Dec 24 | 15:41
+SMALLCAP,RRM01,Raghav Product,Stock,Very Bullish,"1,995.40",-0.21,"23 Dec, 2026","1,999.60",Dec 24 | 15:55
+SMALLCAP,MDN,Mishra Dhatu,Stock,Bullish,393.90,-2.03,"21 Dec, 2026",402.05,Dec 24 | 15:59
+SMALLCAP,PP36,Paradeep Phosp,Stock,Bullish,144.92,-2.38,"14 Dec, 2026",148.45,Dec 24 | 15:59
+SMALLCAP,KD08,Krsnaa Diagnost,Stock,Very Bullish,565.65,-3.28,"18 Dec, 2026",584.85,Dec 24 | 15:58
+SMALLCAP,MI57,Megatherm,Stock,Very Bullish,251.15,-5.55,"18 Dec, 2026",265.90,Dec 24 | 15:41
+SMALLCAP,DSL02,Digikore,Stock,Bullish,36.25,-9.26,"07 Dec, 2026",39.95,Dec 24 | 15:41
